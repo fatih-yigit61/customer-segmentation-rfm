@@ -1,0 +1,347 @@
+2026-03-16 12:35:47,804 [INFO] db_utils: SQL dosyasi calistirildi: create_schema_oltp.sql
+2026-03-16 12:35:47,805 [INFO] db_utils: Commit basarili: ecommerce_oltp.db
+2026-03-16 12:35:49,625 [INFO] db_utils: SQLite bulk-load PRAGMA ayarlari aktif.
+2026-03-16 12:35:49,626 [ERROR] db_utils: Hata nedeniyle rollback yapildi (ecommerce_oltp.db): Safety level may not be changed inside a transaction
+2026-03-16 12:37:58,183 [INFO] db_utils: SQL dosyasi calistirildi: create_schema_oltp.sql
+2026-03-16 12:37:58,184 [INFO] db_utils: Commit basarili: ecommerce_oltp.db
+2026-03-16 12:37:59,626 [INFO] db_utils: SQLite bulk-load PRAGMA ayarlari aktif.
+2026-03-16 12:37:59,630 [INFO] db_utils: SQLite varsayilan PRAGMA ayarlarina donuldu.
+2026-03-16 12:37:59,630 [INFO] db_utils: Commit basarili: ecommerce_oltp.db
+2026-03-16 12:37:59,643 [INFO] db_utils: Commit basarili: ecommerce_oltp.db
+2026-03-16 12:37:59,826 [INFO] db_utils: SQLite bulk-load PRAGMA ayarlari aktif.
+2026-03-16 12:37:59,835 [INFO] db_utils:   Products: 5000/5305 satir yuklendi.
+2026-03-16 12:37:59,837 [INFO] db_utils:   Products: 5305/5305 satir yuklendi.
+2026-03-16 12:37:59,840 [INFO] db_utils: Products: Yukleme tamamlandi. Toplam: 5305 satir.
+2026-03-16 12:37:59,842 [INFO] db_utils: SQLite varsayilan PRAGMA ayarlarina donuldu.
+2026-03-16 12:37:59,842 [INFO] db_utils: Commit basarili: ecommerce_oltp.db
+2026-03-16 12:37:59,921 [INFO] db_utils: SQLite bulk-load PRAGMA ayarlari aktif.
+2026-03-16 12:37:59,932 [INFO] db_utils:   Customers: 5000/5942 satir yuklendi.
+2026-03-16 12:37:59,934 [INFO] db_utils:   Customers: 5942/5942 satir yuklendi.
+2026-03-16 12:37:59,936 [INFO] db_utils: Customers: Yukleme tamamlandi. Toplam: 5942 satir.
+2026-03-16 12:37:59,937 [INFO] db_utils: SQLite varsayilan PRAGMA ayarlarina donuldu.
+2026-03-16 12:37:59,938 [INFO] db_utils: Commit basarili: ecommerce_oltp.db
+2026-03-16 12:38:00,130 [INFO] db_utils: SQLite bulk-load PRAGMA ayarlari aktif.
+2026-03-16 12:38:00,140 [INFO] db_utils:   Invoices: 5000/44876 satir yuklendi.
+2026-03-16 12:38:00,151 [INFO] db_utils:   Invoices: 10000/44876 satir yuklendi.
+2026-03-16 12:38:00,161 [INFO] db_utils:   Invoices: 15000/44876 satir yuklendi.
+2026-03-16 12:38:00,170 [INFO] db_utils:   Invoices: 20000/44876 satir yuklendi.
+2026-03-16 12:38:00,180 [INFO] db_utils:   Invoices: 25000/44876 satir yuklendi.
+2026-03-16 12:38:00,189 [INFO] db_utils:   Invoices: 30000/44876 satir yuklendi.
+2026-03-16 12:38:00,198 [INFO] db_utils:   Invoices: 35000/44876 satir yuklendi.
+2026-03-16 12:38:00,211 [INFO] db_utils:   Invoices: 40000/44876 satir yuklendi.
+2026-03-16 12:38:00,222 [INFO] db_utils:   Invoices: 44876/44876 satir yuklendi.
+2026-03-16 12:38:00,232 [INFO] db_utils: Invoices: Yukleme tamamlandi. Toplam: 44876 satir.
+2026-03-16 12:38:00,233 [INFO] db_utils: SQLite varsayilan PRAGMA ayarlarina donuldu.
+2026-03-16 12:38:00,233 [INFO] db_utils: Commit basarili: ecommerce_oltp.db
+2026-03-16 12:38:00,460 [INFO] db_utils: Commit basarili: ecommerce_oltp.db
+2026-03-16 12:38:01,153 [INFO] db_utils: SQLite bulk-load PRAGMA ayarlari aktif.
+2026-03-16 12:38:01,164 [INFO] db_utils:   InvoiceItems: 5000/824364 satir yuklendi.
+2026-03-16 12:38:01,174 [INFO] db_utils:   InvoiceItems: 10000/824364 satir yuklendi.
+2026-03-16 12:38:01,184 [INFO] db_utils:   InvoiceItems: 15000/824364 satir yuklendi.
+2026-03-16 12:38:01,194 [INFO] db_utils:   InvoiceItems: 20000/824364 satir yuklendi.
+2026-03-16 12:38:01,204 [INFO] db_utils:   InvoiceItems: 25000/824364 satir yuklendi.
+2026-03-16 12:38:01,213 [INFO] db_utils:   InvoiceItems: 30000/824364 satir yuklendi.
+2026-03-16 12:38:01,222 [INFO] db_utils:   InvoiceItems: 35000/824364 satir yuklendi.
+2026-03-16 12:38:01,232 [INFO] db_utils:   InvoiceItems: 40000/824364 satir yuklendi.
+2026-03-16 12:38:01,241 [INFO] db_utils:   InvoiceItems: 45000/824364 satir yuklendi.
+2026-03-16 12:38:01,250 [INFO] db_utils:   InvoiceItems: 50000/824364 satir yuklendi.
+2026-03-16 12:38:01,259 [INFO] db_utils:   InvoiceItems: 55000/824364 satir yuklendi.
+2026-03-16 12:38:01,269 [INFO] db_utils:   InvoiceItems: 60000/824364 satir yuklendi.
+2026-03-16 12:38:01,279 [INFO] db_utils:   InvoiceItems: 65000/824364 satir yuklendi.
+2026-03-16 12:38:01,289 [INFO] db_utils:   InvoiceItems: 70000/824364 satir yuklendi.
+2026-03-16 12:38:01,300 [INFO] db_utils:   InvoiceItems: 75000/824364 satir yuklendi.
+2026-03-16 12:38:01,310 [INFO] db_utils:   InvoiceItems: 80000/824364 satir yuklendi.
+2026-03-16 12:38:01,320 [INFO] db_utils:   InvoiceItems: 85000/824364 satir yuklendi.
+2026-03-16 12:38:01,329 [INFO] db_utils:   InvoiceItems: 90000/824364 satir yuklendi.
+2026-03-16 12:38:01,338 [INFO] db_utils:   InvoiceItems: 95000/824364 satir yuklendi.
+2026-03-16 12:38:01,349 [INFO] db_utils:   InvoiceItems: 100000/824364 satir yuklendi.
+2026-03-16 12:38:01,382 [INFO] db_utils:   InvoiceItems: 105000/824364 satir yuklendi.
+2026-03-16 12:38:01,392 [INFO] db_utils:   InvoiceItems: 110000/824364 satir yuklendi.
+2026-03-16 12:38:01,401 [INFO] db_utils:   InvoiceItems: 115000/824364 satir yuklendi.
+2026-03-16 12:38:01,411 [INFO] db_utils:   InvoiceItems: 120000/824364 satir yuklendi.
+2026-03-16 12:38:01,422 [INFO] db_utils:   InvoiceItems: 125000/824364 satir yuklendi.
+2026-03-16 12:38:01,432 [INFO] db_utils:   InvoiceItems: 130000/824364 satir yuklendi.
+2026-03-16 12:38:01,441 [INFO] db_utils:   InvoiceItems: 135000/824364 satir yuklendi.
+2026-03-16 12:38:01,452 [INFO] db_utils:   InvoiceItems: 140000/824364 satir yuklendi.
+2026-03-16 12:38:01,462 [INFO] db_utils:   InvoiceItems: 145000/824364 satir yuklendi.
+2026-03-16 12:38:01,473 [INFO] db_utils:   InvoiceItems: 150000/824364 satir yuklendi.
+2026-03-16 12:38:01,483 [INFO] db_utils:   InvoiceItems: 155000/824364 satir yuklendi.
+2026-03-16 12:38:01,493 [INFO] db_utils:   InvoiceItems: 160000/824364 satir yuklendi.
+2026-03-16 12:38:01,503 [INFO] db_utils:   InvoiceItems: 165000/824364 satir yuklendi.
+2026-03-16 12:38:01,512 [INFO] db_utils:   InvoiceItems: 170000/824364 satir yuklendi.
+2026-03-16 12:38:01,523 [INFO] db_utils:   InvoiceItems: 175000/824364 satir yuklendi.
+2026-03-16 12:38:01,532 [INFO] db_utils:   InvoiceItems: 180000/824364 satir yuklendi.
+2026-03-16 12:38:01,543 [INFO] db_utils:   InvoiceItems: 185000/824364 satir yuklendi.
+2026-03-16 12:38:01,553 [INFO] db_utils:   InvoiceItems: 190000/824364 satir yuklendi.
+2026-03-16 12:38:01,564 [INFO] db_utils:   InvoiceItems: 195000/824364 satir yuklendi.
+2026-03-16 12:38:01,573 [INFO] db_utils:   InvoiceItems: 200000/824364 satir yuklendi.
+2026-03-16 12:38:01,584 [INFO] db_utils:   InvoiceItems: 205000/824364 satir yuklendi.
+2026-03-16 12:38:01,594 [INFO] db_utils:   InvoiceItems: 210000/824364 satir yuklendi.
+2026-03-16 12:38:01,605 [INFO] db_utils:   InvoiceItems: 215000/824364 satir yuklendi.
+2026-03-16 12:38:01,616 [INFO] db_utils:   InvoiceItems: 220000/824364 satir yuklendi.
+2026-03-16 12:38:01,627 [INFO] db_utils:   InvoiceItems: 225000/824364 satir yuklendi.
+2026-03-16 12:38:01,637 [INFO] db_utils:   InvoiceItems: 230000/824364 satir yuklendi.
+2026-03-16 12:38:01,654 [INFO] db_utils:   InvoiceItems: 235000/824364 satir yuklendi.
+2026-03-16 12:38:01,665 [INFO] db_utils:   InvoiceItems: 240000/824364 satir yuklendi.
+2026-03-16 12:38:01,674 [INFO] db_utils:   InvoiceItems: 245000/824364 satir yuklendi.
+2026-03-16 12:38:01,684 [INFO] db_utils:   InvoiceItems: 250000/824364 satir yuklendi.
+2026-03-16 12:38:01,698 [INFO] db_utils:   InvoiceItems: 255000/824364 satir yuklendi.
+2026-03-16 12:38:01,708 [INFO] db_utils:   InvoiceItems: 260000/824364 satir yuklendi.
+2026-03-16 12:38:01,719 [INFO] db_utils:   InvoiceItems: 265000/824364 satir yuklendi.
+2026-03-16 12:38:01,728 [INFO] db_utils:   InvoiceItems: 270000/824364 satir yuklendi.
+2026-03-16 12:38:01,738 [INFO] db_utils:   InvoiceItems: 275000/824364 satir yuklendi.
+2026-03-16 12:38:01,748 [INFO] db_utils:   InvoiceItems: 280000/824364 satir yuklendi.
+2026-03-16 12:38:01,758 [INFO] db_utils:   InvoiceItems: 285000/824364 satir yuklendi.
+2026-03-16 12:38:01,768 [INFO] db_utils:   InvoiceItems: 290000/824364 satir yuklendi.
+2026-03-16 12:38:01,778 [INFO] db_utils:   InvoiceItems: 295000/824364 satir yuklendi.
+2026-03-16 12:38:01,787 [INFO] db_utils:   InvoiceItems: 300000/824364 satir yuklendi.
+2026-03-16 12:38:01,797 [INFO] db_utils:   InvoiceItems: 305000/824364 satir yuklendi.
+2026-03-16 12:38:01,807 [INFO] db_utils:   InvoiceItems: 310000/824364 satir yuklendi.
+2026-03-16 12:38:01,816 [INFO] db_utils:   InvoiceItems: 315000/824364 satir yuklendi.
+2026-03-16 12:38:01,828 [INFO] db_utils:   InvoiceItems: 320000/824364 satir yuklendi.
+2026-03-16 12:38:01,837 [INFO] db_utils:   InvoiceItems: 325000/824364 satir yuklendi.
+2026-03-16 12:38:01,847 [INFO] db_utils:   InvoiceItems: 330000/824364 satir yuklendi.
+2026-03-16 12:38:01,857 [INFO] db_utils:   InvoiceItems: 335000/824364 satir yuklendi.
+2026-03-16 12:38:01,868 [INFO] db_utils:   InvoiceItems: 340000/824364 satir yuklendi.
+2026-03-16 12:38:01,878 [INFO] db_utils:   InvoiceItems: 345000/824364 satir yuklendi.
+2026-03-16 12:38:01,888 [INFO] db_utils:   InvoiceItems: 350000/824364 satir yuklendi.
+2026-03-16 12:38:01,898 [INFO] db_utils:   InvoiceItems: 355000/824364 satir yuklendi.
+2026-03-16 12:38:01,909 [INFO] db_utils:   InvoiceItems: 360000/824364 satir yuklendi.
+2026-03-16 12:38:01,919 [INFO] db_utils:   InvoiceItems: 365000/824364 satir yuklendi.
+2026-03-16 12:38:01,930 [INFO] db_utils:   InvoiceItems: 370000/824364 satir yuklendi.
+2026-03-16 12:38:01,945 [INFO] db_utils:   InvoiceItems: 375000/824364 satir yuklendi.
+2026-03-16 12:38:01,956 [INFO] db_utils:   InvoiceItems: 380000/824364 satir yuklendi.
+2026-03-16 12:38:01,967 [INFO] db_utils:   InvoiceItems: 385000/824364 satir yuklendi.
+2026-03-16 12:38:01,977 [INFO] db_utils:   InvoiceItems: 390000/824364 satir yuklendi.
+2026-03-16 12:38:01,986 [INFO] db_utils:   InvoiceItems: 395000/824364 satir yuklendi.
+2026-03-16 12:38:01,996 [INFO] db_utils:   InvoiceItems: 400000/824364 satir yuklendi.
+2026-03-16 12:38:02,005 [INFO] db_utils:   InvoiceItems: 405000/824364 satir yuklendi.
+2026-03-16 12:38:02,015 [INFO] db_utils:   InvoiceItems: 410000/824364 satir yuklendi.
+2026-03-16 12:38:02,024 [INFO] db_utils:   InvoiceItems: 415000/824364 satir yuklendi.
+2026-03-16 12:38:02,033 [INFO] db_utils:   InvoiceItems: 420000/824364 satir yuklendi.
+2026-03-16 12:38:02,043 [INFO] db_utils:   InvoiceItems: 425000/824364 satir yuklendi.
+2026-03-16 12:38:02,052 [INFO] db_utils:   InvoiceItems: 430000/824364 satir yuklendi.
+2026-03-16 12:38:02,061 [INFO] db_utils:   InvoiceItems: 435000/824364 satir yuklendi.
+2026-03-16 12:38:02,071 [INFO] db_utils:   InvoiceItems: 440000/824364 satir yuklendi.
+2026-03-16 12:38:02,081 [INFO] db_utils:   InvoiceItems: 445000/824364 satir yuklendi.
+2026-03-16 12:38:02,090 [INFO] db_utils:   InvoiceItems: 450000/824364 satir yuklendi.
+2026-03-16 12:38:02,099 [INFO] db_utils:   InvoiceItems: 455000/824364 satir yuklendi.
+2026-03-16 12:38:02,108 [INFO] db_utils:   InvoiceItems: 460000/824364 satir yuklendi.
+2026-03-16 12:38:02,118 [INFO] db_utils:   InvoiceItems: 465000/824364 satir yuklendi.
+2026-03-16 12:38:02,127 [INFO] db_utils:   InvoiceItems: 470000/824364 satir yuklendi.
+2026-03-16 12:38:02,137 [INFO] db_utils:   InvoiceItems: 475000/824364 satir yuklendi.
+2026-03-16 12:38:02,146 [INFO] db_utils:   InvoiceItems: 480000/824364 satir yuklendi.
+2026-03-16 12:38:02,156 [INFO] db_utils:   InvoiceItems: 485000/824364 satir yuklendi.
+2026-03-16 12:38:02,167 [INFO] db_utils:   InvoiceItems: 490000/824364 satir yuklendi.
+2026-03-16 12:38:02,177 [INFO] db_utils:   InvoiceItems: 495000/824364 satir yuklendi.
+2026-03-16 12:38:02,186 [INFO] db_utils:   InvoiceItems: 500000/824364 satir yuklendi.
+2026-03-16 12:38:02,195 [INFO] db_utils:   InvoiceItems: 505000/824364 satir yuklendi.
+2026-03-16 12:38:02,212 [INFO] db_utils:   InvoiceItems: 510000/824364 satir yuklendi.
+2026-03-16 12:38:02,227 [INFO] db_utils:   InvoiceItems: 515000/824364 satir yuklendi.
+2026-03-16 12:38:02,237 [INFO] db_utils:   InvoiceItems: 520000/824364 satir yuklendi.
+2026-03-16 12:38:02,249 [INFO] db_utils:   InvoiceItems: 525000/824364 satir yuklendi.
+2026-03-16 12:38:02,262 [INFO] db_utils:   InvoiceItems: 530000/824364 satir yuklendi.
+2026-03-16 12:38:02,273 [INFO] db_utils:   InvoiceItems: 535000/824364 satir yuklendi.
+2026-03-16 12:38:02,283 [INFO] db_utils:   InvoiceItems: 540000/824364 satir yuklendi.
+2026-03-16 12:38:02,293 [INFO] db_utils:   InvoiceItems: 545000/824364 satir yuklendi.
+2026-03-16 12:38:02,303 [INFO] db_utils:   InvoiceItems: 550000/824364 satir yuklendi.
+2026-03-16 12:38:02,312 [INFO] db_utils:   InvoiceItems: 555000/824364 satir yuklendi.
+2026-03-16 12:38:02,322 [INFO] db_utils:   InvoiceItems: 560000/824364 satir yuklendi.
+2026-03-16 12:38:02,331 [INFO] db_utils:   InvoiceItems: 565000/824364 satir yuklendi.
+2026-03-16 12:38:02,340 [INFO] db_utils:   InvoiceItems: 570000/824364 satir yuklendi.
+2026-03-16 12:38:02,349 [INFO] db_utils:   InvoiceItems: 575000/824364 satir yuklendi.
+2026-03-16 12:38:02,359 [INFO] db_utils:   InvoiceItems: 580000/824364 satir yuklendi.
+2026-03-16 12:38:02,369 [INFO] db_utils:   InvoiceItems: 585000/824364 satir yuklendi.
+2026-03-16 12:38:02,378 [INFO] db_utils:   InvoiceItems: 590000/824364 satir yuklendi.
+2026-03-16 12:38:02,389 [INFO] db_utils:   InvoiceItems: 595000/824364 satir yuklendi.
+2026-03-16 12:38:02,399 [INFO] db_utils:   InvoiceItems: 600000/824364 satir yuklendi.
+2026-03-16 12:38:02,408 [INFO] db_utils:   InvoiceItems: 605000/824364 satir yuklendi.
+2026-03-16 12:38:02,420 [INFO] db_utils:   InvoiceItems: 610000/824364 satir yuklendi.
+2026-03-16 12:38:02,431 [INFO] db_utils:   InvoiceItems: 615000/824364 satir yuklendi.
+2026-03-16 12:38:02,442 [INFO] db_utils:   InvoiceItems: 620000/824364 satir yuklendi.
+2026-03-16 12:38:02,453 [INFO] db_utils:   InvoiceItems: 625000/824364 satir yuklendi.
+2026-03-16 12:38:02,463 [INFO] db_utils:   InvoiceItems: 630000/824364 satir yuklendi.
+2026-03-16 12:38:02,474 [INFO] db_utils:   InvoiceItems: 635000/824364 satir yuklendi.
+2026-03-16 12:38:02,483 [INFO] db_utils:   InvoiceItems: 640000/824364 satir yuklendi.
+2026-03-16 12:38:02,494 [INFO] db_utils:   InvoiceItems: 645000/824364 satir yuklendi.
+2026-03-16 12:38:02,503 [INFO] db_utils:   InvoiceItems: 650000/824364 satir yuklendi.
+2026-03-16 12:38:02,514 [INFO] db_utils:   InvoiceItems: 655000/824364 satir yuklendi.
+2026-03-16 12:38:02,525 [INFO] db_utils:   InvoiceItems: 660000/824364 satir yuklendi.
+2026-03-16 12:38:02,539 [INFO] db_utils:   InvoiceItems: 665000/824364 satir yuklendi.
+2026-03-16 12:38:02,550 [INFO] db_utils:   InvoiceItems: 670000/824364 satir yuklendi.
+2026-03-16 12:38:02,560 [INFO] db_utils:   InvoiceItems: 675000/824364 satir yuklendi.
+2026-03-16 12:38:02,572 [INFO] db_utils:   InvoiceItems: 680000/824364 satir yuklendi.
+2026-03-16 12:38:02,582 [INFO] db_utils:   InvoiceItems: 685000/824364 satir yuklendi.
+2026-03-16 12:38:02,595 [INFO] db_utils:   InvoiceItems: 690000/824364 satir yuklendi.
+2026-03-16 12:38:02,606 [INFO] db_utils:   InvoiceItems: 695000/824364 satir yuklendi.
+2026-03-16 12:38:02,615 [INFO] db_utils:   InvoiceItems: 700000/824364 satir yuklendi.
+2026-03-16 12:38:02,625 [INFO] db_utils:   InvoiceItems: 705000/824364 satir yuklendi.
+2026-03-16 12:38:02,635 [INFO] db_utils:   InvoiceItems: 710000/824364 satir yuklendi.
+2026-03-16 12:38:02,644 [INFO] db_utils:   InvoiceItems: 715000/824364 satir yuklendi.
+2026-03-16 12:38:02,654 [INFO] db_utils:   InvoiceItems: 720000/824364 satir yuklendi.
+2026-03-16 12:38:02,665 [INFO] db_utils:   InvoiceItems: 725000/824364 satir yuklendi.
+2026-03-16 12:38:02,675 [INFO] db_utils:   InvoiceItems: 730000/824364 satir yuklendi.
+2026-03-16 12:38:02,685 [INFO] db_utils:   InvoiceItems: 735000/824364 satir yuklendi.
+2026-03-16 12:38:02,695 [INFO] db_utils:   InvoiceItems: 740000/824364 satir yuklendi.
+2026-03-16 12:38:02,705 [INFO] db_utils:   InvoiceItems: 745000/824364 satir yuklendi.
+2026-03-16 12:38:02,715 [INFO] db_utils:   InvoiceItems: 750000/824364 satir yuklendi.
+2026-03-16 12:38:02,725 [INFO] db_utils:   InvoiceItems: 755000/824364 satir yuklendi.
+2026-03-16 12:38:02,735 [INFO] db_utils:   InvoiceItems: 760000/824364 satir yuklendi.
+2026-03-16 12:38:02,746 [INFO] db_utils:   InvoiceItems: 765000/824364 satir yuklendi.
+2026-03-16 12:38:02,756 [INFO] db_utils:   InvoiceItems: 770000/824364 satir yuklendi.
+2026-03-16 12:38:02,766 [INFO] db_utils:   InvoiceItems: 775000/824364 satir yuklendi.
+2026-03-16 12:38:02,776 [INFO] db_utils:   InvoiceItems: 780000/824364 satir yuklendi.
+2026-03-16 12:38:02,787 [INFO] db_utils:   InvoiceItems: 785000/824364 satir yuklendi.
+2026-03-16 12:38:02,797 [INFO] db_utils:   InvoiceItems: 790000/824364 satir yuklendi.
+2026-03-16 12:38:02,807 [INFO] db_utils:   InvoiceItems: 795000/824364 satir yuklendi.
+2026-03-16 12:38:02,817 [INFO] db_utils:   InvoiceItems: 800000/824364 satir yuklendi.
+2026-03-16 12:38:02,829 [INFO] db_utils:   InvoiceItems: 805000/824364 satir yuklendi.
+2026-03-16 12:38:02,840 [INFO] db_utils:   InvoiceItems: 810000/824364 satir yuklendi.
+2026-03-16 12:38:02,851 [INFO] db_utils:   InvoiceItems: 815000/824364 satir yuklendi.
+2026-03-16 12:38:02,862 [INFO] db_utils:   InvoiceItems: 820000/824364 satir yuklendi.
+2026-03-16 12:38:02,872 [INFO] db_utils:   InvoiceItems: 824364/824364 satir yuklendi.
+2026-03-16 12:38:03,180 [INFO] db_utils: InvoiceItems: Yukleme tamamlandi. Toplam: 824364 satir.
+2026-03-16 12:38:03,182 [INFO] db_utils: SQLite varsayilan PRAGMA ayarlarina donuldu.
+2026-03-16 12:38:03,182 [INFO] db_utils: Commit basarili: ecommerce_oltp.db
+2026-03-16 12:38:03,227 [INFO] db_utils: Commit basarili: ecommerce_oltp.db
+2026-03-16 12:38:03,665 [INFO] db_utils: Commit basarili: ecommerce_oltp.db
+2026-03-16 12:38:04,602 [INFO] db_utils: Commit basarili: ecommerce_oltp.db
+2026-03-16 12:38:04,616 [INFO] db_utils: Commit basarili: ecommerce_oltp.db
+2026-03-16 12:54:41,311 [INFO] db_utils: Yedek olusturuldu: C:\Users\W10\Desktop\Customer Segmentation from E-Commerce Transaction Data Using RFM Analysis and Clustering\data\database\backups\ecommerce_oltp_20260316_125441.db
+2026-03-16 12:54:44,530 [INFO] db_utils: Commit basarili: ecommerce_oltp.db
+2026-03-16 12:54:44,601 [INFO] db_utils: Commit basarili: ecommerce_oltp.db
+2026-03-16 12:54:49,418 [INFO] db_utils: SQL dosyasi calistirildi: data_cleaning_queries.sql
+2026-03-16 12:54:49,418 [INFO] db_utils: Commit basarili: ecommerce_oltp.db
+2026-03-16 12:54:49,729 [INFO] db_utils: Commit basarili: ecommerce_oltp.db
+2026-03-16 12:54:50,727 [INFO] data_validation:   [PASS] 'CustomerID' NULL kontrolu: 0 NULL deger bulundu
+2026-03-16 12:54:50,744 [INFO] data_validation:   [PASS] 'Invoice' NULL kontrolu: 0 NULL deger bulundu
+2026-03-16 12:54:50,762 [INFO] data_validation:   [PASS] 'StockCode' NULL kontrolu: 0 NULL deger bulundu
+2026-03-16 12:54:50,764 [INFO] data_validation:   [PASS] 'Quantity' pozitif deger kontrolu: 0 sifir/negatif deger bulundu
+2026-03-16 12:54:50,766 [INFO] data_validation:   [PASS] 'Price' pozitif deger kontrolu: 0 sifir/negatif deger bulundu
+2026-03-16 12:54:50,768 [INFO] data_validation:   [PASS] 'TotalPrice' pozitif deger kontrolu: 0 sifir/negatif deger bulundu
+2026-03-16 12:54:50,964 [INFO] data_validation:   [PASS] 'Invoice' iptal fatura kontrolu: 0 iptal fatura bulundu
+2026-03-16 12:54:50,996 [INFO] data_validation:   [PASS] 'InvoiceDate' tarih araligi [2009-01-01, 2012-12-31]: 0 aralik-disi kayit bulundu
+2026-03-16 12:54:50,997 [INFO] data_validation:   [PASS] Minimum satir sayisi (>= 500000): Mevcut satir sayisi: 779421
+2026-03-16 12:54:51,385 [INFO] db_utils: Commit basarili: ecommerce_oltp.db
+2026-03-16 12:58:47,482 [INFO] db_utils: Commit basarili: ecommerce_oltp.db
+2026-03-16 12:59:20,338 [INFO] db_utils: SQL dosyasi calistirildi: create_indexes.sql
+2026-03-16 12:59:20,338 [INFO] db_utils: Commit basarili: ecommerce_oltp.db
+2026-03-16 12:59:20,361 [INFO] db_utils: Commit basarili: ecommerce_oltp.db
+2026-03-16 13:00:41,829 [INFO] db_utils: OLAP Star Schema olusturuluyor...
+2026-03-16 13:00:41,854 [INFO] db_utils: SQL dosyasi calistirildi: create_schema_star.sql
+2026-03-16 13:00:41,854 [INFO] db_utils: Commit basarili: ecommerce_olap.db
+2026-03-16 13:00:41,855 [INFO] db_utils: OLAP schema hazir: C:\Users\W10\Desktop\Customer Segmentation from E-Commerce Transaction Data Using RFM Analysis and Clustering\data\database\ecommerce_olap.db
+2026-03-16 13:00:41,858 [INFO] db_utils: Commit basarili: ecommerce_olap.db
+2026-03-16 13:00:41,905 [ERROR] db_utils: Hata nedeniyle rollback yapildi (ecommerce_olap.db): batch_insert() got an unexpected keyword argument 'data'
+2026-03-16 13:02:06,172 [INFO] db_utils: OLAP Star Schema olusturuluyor...
+2026-03-16 13:02:06,195 [INFO] db_utils: SQL dosyasi calistirildi: create_schema_star.sql
+2026-03-16 13:02:06,196 [INFO] db_utils: Commit basarili: ecommerce_olap.db
+2026-03-16 13:02:06,196 [INFO] db_utils: OLAP schema hazir: C:\Users\W10\Desktop\Customer Segmentation from E-Commerce Transaction Data Using RFM Analysis and Clustering\data\database\ecommerce_olap.db
+2026-03-16 13:02:06,198 [INFO] db_utils: Commit basarili: ecommerce_olap.db
+2026-03-16 13:02:06,247 [INFO] db_utils:   DimDate: 1000/1095 satir yuklendi.
+2026-03-16 13:02:06,248 [INFO] db_utils:   DimDate: 1095/1095 satir yuklendi.
+2026-03-16 13:02:06,251 [INFO] db_utils: DimDate: Yukleme tamamlandi. Toplam: 1095 satir.
+2026-03-16 13:02:06,251 [INFO] db_utils: Commit basarili: ecommerce_olap.db
+2026-03-16 13:02:06,324 [INFO] db_utils: Commit basarili: ecommerce_oltp.db
+2026-03-16 13:02:06,348 [INFO] db_utils:   DimCustomer: 5000/5881 satir yuklendi.
+2026-03-16 13:02:06,350 [INFO] db_utils:   DimCustomer: 5881/5881 satir yuklendi.
+2026-03-16 13:02:06,353 [INFO] db_utils: DimCustomer: Yukleme tamamlandi. Toplam: 5881 satir.
+2026-03-16 13:02:06,354 [INFO] db_utils: Commit basarili: ecommerce_olap.db
+2026-03-16 13:02:06,364 [INFO] db_utils:   DimProduct: 4646/4646 satir yuklendi.
+2026-03-16 13:02:06,367 [INFO] db_utils: DimProduct: Yukleme tamamlandi. Toplam: 4646 satir.
+2026-03-16 13:02:06,368 [INFO] db_utils: Commit basarili: ecommerce_olap.db
+2026-03-16 13:02:08,684 [INFO] db_utils: Commit basarili: ecommerce_oltp.db
+2026-03-16 13:02:12,508 [INFO] db_utils: Commit basarili: ecommerce_olap.db
+2026-03-16 13:02:13,866 [INFO] db_utils:   FactSales: 50000/805549 satir yuklendi.
+2026-03-16 13:02:14,144 [INFO] db_utils:   FactSales: 100000/805549 satir yuklendi.
+2026-03-16 13:02:14,502 [INFO] db_utils:   FactSales: 150000/805549 satir yuklendi.
+2026-03-16 13:02:14,961 [INFO] db_utils:   FactSales: 200000/805549 satir yuklendi.
+2026-03-16 13:02:15,483 [INFO] db_utils:   FactSales: 250000/805549 satir yuklendi.
+2026-03-16 13:02:16,035 [INFO] db_utils:   FactSales: 300000/805549 satir yuklendi.
+2026-03-16 13:02:16,612 [INFO] db_utils:   FactSales: 350000/805549 satir yuklendi.
+2026-03-16 13:02:17,216 [INFO] db_utils:   FactSales: 400000/805549 satir yuklendi.
+2026-03-16 13:02:17,796 [INFO] db_utils:   FactSales: 450000/805549 satir yuklendi.
+2026-03-16 13:02:18,475 [INFO] db_utils:   FactSales: 500000/805549 satir yuklendi.
+2026-03-16 13:02:19,161 [INFO] db_utils:   FactSales: 550000/805549 satir yuklendi.
+2026-03-16 13:02:19,828 [INFO] db_utils:   FactSales: 600000/805549 satir yuklendi.
+2026-03-16 13:02:20,501 [INFO] db_utils:   FactSales: 650000/805549 satir yuklendi.
+2026-03-16 13:02:21,183 [INFO] db_utils:   FactSales: 700000/805549 satir yuklendi.
+2026-03-16 13:02:21,876 [INFO] db_utils:   FactSales: 750000/805549 satir yuklendi.
+2026-03-16 13:02:22,594 [INFO] db_utils:   FactSales: 800000/805549 satir yuklendi.
+2026-03-16 13:02:22,680 [INFO] db_utils:   FactSales: 805549/805549 satir yuklendi.
+2026-03-16 13:02:22,763 [INFO] db_utils: FactSales: Yukleme tamamlandi. Toplam: 805549 satir.
+2026-03-16 13:02:22,764 [INFO] db_utils: Commit basarili: ecommerce_olap.db
+2026-03-16 13:02:23,073 [INFO] db_utils: Commit basarili: ecommerce_oltp.db
+2026-03-16 13:02:23,273 [INFO] db_utils: Commit basarili: ecommerce_olap.db
+2026-03-16 13:02:23,286 [INFO] db_utils: Tablo satir sayisi dogrulamasi basladi...
+2026-03-16 13:02:23,286 [ERROR] db_utils: Hata nedeniyle rollback yapildi (ecommerce_olap.db): 'list' object has no attribute 'items'
+2026-03-16 13:03:05,746 [INFO] db_utils: OLAP Star Schema olusturuluyor...
+2026-03-16 13:03:05,769 [INFO] db_utils: SQL dosyasi calistirildi: create_schema_star.sql
+2026-03-16 13:03:05,770 [INFO] db_utils: Commit basarili: ecommerce_olap.db
+2026-03-16 13:03:05,771 [INFO] db_utils: OLAP schema hazir: C:\Users\W10\Desktop\Customer Segmentation from E-Commerce Transaction Data Using RFM Analysis and Clustering\data\database\ecommerce_olap.db
+2026-03-16 13:03:05,773 [INFO] db_utils: Commit basarili: ecommerce_olap.db
+2026-03-16 13:03:05,821 [INFO] db_utils:   DimDate: 1000/1095 satir yuklendi.
+2026-03-16 13:03:05,822 [INFO] db_utils:   DimDate: 1095/1095 satir yuklendi.
+2026-03-16 13:03:05,825 [INFO] db_utils: DimDate: Yukleme tamamlandi. Toplam: 1095 satir.
+2026-03-16 13:03:05,826 [INFO] db_utils: Commit basarili: ecommerce_olap.db
+2026-03-16 13:03:05,903 [INFO] db_utils: Commit basarili: ecommerce_oltp.db
+2026-03-16 13:03:05,926 [INFO] db_utils:   DimCustomer: 5000/5881 satir yuklendi.
+2026-03-16 13:03:05,929 [INFO] db_utils:   DimCustomer: 5881/5881 satir yuklendi.
+2026-03-16 13:03:05,932 [INFO] db_utils: DimCustomer: Yukleme tamamlandi. Toplam: 5881 satir.
+2026-03-16 13:03:05,933 [INFO] db_utils: Commit basarili: ecommerce_olap.db
+2026-03-16 13:03:05,944 [INFO] db_utils:   DimProduct: 4646/4646 satir yuklendi.
+2026-03-16 13:03:05,948 [INFO] db_utils: DimProduct: Yukleme tamamlandi. Toplam: 4646 satir.
+2026-03-16 13:03:05,949 [INFO] db_utils: Commit basarili: ecommerce_olap.db
+2026-03-16 13:03:08,239 [INFO] db_utils: Commit basarili: ecommerce_oltp.db
+2026-03-16 13:03:12,013 [INFO] db_utils: Commit basarili: ecommerce_olap.db
+2026-03-16 13:03:13,384 [INFO] db_utils:   FactSales: 50000/805549 satir yuklendi.
+2026-03-16 13:03:13,670 [INFO] db_utils:   FactSales: 100000/805549 satir yuklendi.
+2026-03-16 13:03:14,031 [INFO] db_utils:   FactSales: 150000/805549 satir yuklendi.
+2026-03-16 13:03:14,481 [INFO] db_utils:   FactSales: 200000/805549 satir yuklendi.
+2026-03-16 13:03:15,015 [INFO] db_utils:   FactSales: 250000/805549 satir yuklendi.
+2026-03-16 13:03:15,557 [INFO] db_utils:   FactSales: 300000/805549 satir yuklendi.
+2026-03-16 13:03:16,155 [INFO] db_utils:   FactSales: 350000/805549 satir yuklendi.
+2026-03-16 13:03:16,757 [INFO] db_utils:   FactSales: 400000/805549 satir yuklendi.
+2026-03-16 13:03:17,342 [INFO] db_utils:   FactSales: 450000/805549 satir yuklendi.
+2026-03-16 13:03:18,035 [INFO] db_utils:   FactSales: 500000/805549 satir yuklendi.
+2026-03-16 13:03:18,683 [INFO] db_utils:   FactSales: 550000/805549 satir yuklendi.
+2026-03-16 13:03:19,387 [INFO] db_utils:   FactSales: 600000/805549 satir yuklendi.
+2026-03-16 13:03:20,073 [INFO] db_utils:   FactSales: 650000/805549 satir yuklendi.
+2026-03-16 13:03:20,750 [INFO] db_utils:   FactSales: 700000/805549 satir yuklendi.
+2026-03-16 13:03:21,438 [INFO] db_utils:   FactSales: 750000/805549 satir yuklendi.
+2026-03-16 13:03:22,175 [INFO] db_utils:   FactSales: 800000/805549 satir yuklendi.
+2026-03-16 13:03:22,254 [INFO] db_utils:   FactSales: 805549/805549 satir yuklendi.
+2026-03-16 13:03:22,351 [INFO] db_utils: FactSales: Yukleme tamamlandi. Toplam: 805549 satir.
+2026-03-16 13:03:22,353 [INFO] db_utils: Commit basarili: ecommerce_olap.db
+2026-03-16 13:03:22,648 [INFO] db_utils: Commit basarili: ecommerce_oltp.db
+2026-03-16 13:03:22,856 [INFO] db_utils: Commit basarili: ecommerce_olap.db
+2026-03-16 13:03:22,869 [INFO] db_utils: Tablo satir sayisi dogrulamasi basladi...
+2026-03-16 13:03:22,870 [INFO] db_utils:   DimDate: 1,095 satir
+2026-03-16 13:03:22,871 [INFO] db_utils:   DimCustomer: 5,881 satir
+2026-03-16 13:03:22,872 [INFO] db_utils:   DimProduct: 4,646 satir
+2026-03-16 13:03:22,883 [INFO] db_utils:   FactSales: 805,549 satir
+2026-03-16 13:03:22,884 [INFO] db_utils: Commit basarili: ecommerce_olap.db
+2026-03-16 13:03:23,143 [INFO] db_utils: Commit basarili: ecommerce_olap.db
+2026-03-16 13:03:23,167 [INFO] matplotlib.category: Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-03-16 13:03:23,169 [INFO] matplotlib.category: Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-03-16 13:03:23,182 [INFO] matplotlib.category: Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-03-16 13:03:24,276 [INFO] db_utils: Commit basarili: ecommerce_olap.db
+2026-03-16 13:03:24,807 [INFO] db_utils: Commit basarili: ecommerce_olap.db
+2026-03-16 13:15:07,628 [INFO] db_utils: Commit basarili: ecommerce_oltp.db
+2026-03-16 13:15:08,445 [INFO] matplotlib.category: Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-03-16 13:15:08,452 [INFO] matplotlib.category: Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-03-16 13:15:08,458 [INFO] matplotlib.category: Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-03-16 13:15:08,463 [INFO] matplotlib.category: Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-03-16 13:15:08,488 [INFO] matplotlib.category: Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-03-16 13:15:08,491 [INFO] matplotlib.category: Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-03-16 13:15:09,225 [INFO] db_utils: SQL dosyasi calistirildi: rfm_view.sql
+2026-03-16 13:15:09,226 [INFO] db_utils: Commit basarili: ecommerce_oltp.db
+2026-03-16 13:15:09,969 [INFO] db_utils: Commit basarili: ecommerce_oltp.db
+2026-03-16 13:15:10,851 [INFO] db_utils: Commit basarili: ecommerce_oltp.db
+2026-03-16 13:19:29,816 [INFO] db_utils: Commit basarili: ecommerce_oltp.db
+2026-03-16 13:19:31,142 [INFO] db_utils: Commit basarili: ecommerce_oltp.db
+2026-03-16 13:19:48,566 [INFO] db_utils: Commit basarili: ecommerce_olap.db
+2026-03-16 13:19:48,583 [INFO] matplotlib.category: Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-03-16 13:19:48,586 [INFO] matplotlib.category: Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-03-16 13:19:48,602 [INFO] matplotlib.category: Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-03-16 13:19:48,605 [INFO] matplotlib.category: Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.

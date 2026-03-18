@@ -1,0 +1,38 @@
+# Large data files
+data/raw/
+data/database/
+data/processed/online_retail_II_cached.csv
+
+# Keep processed results (small CSVs)
+!data/processed/customer_segments.csv
+!data/processed/rfm_table.csv
+!data/processed/cleaning_log.csv
+
+# Node
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+*.egg-info/
+dist/
+build/
+.env
+venv/
+env/
+
+# Claude local settings
+.claude/settings.local.json
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Word/Office temp files
+~$*.docx
