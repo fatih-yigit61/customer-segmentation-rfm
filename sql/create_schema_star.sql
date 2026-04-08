@@ -1,16 +1,16 @@
 -- ============================================================
--- Dosya  : create_schema_star.sql
--- Amac   : OLAP Star Schema olusturulmasi (Data Warehouse katmani)
--- Tablolar: DimCustomer, DimProduct, DimDate, FactSales
--- Hedef  : ecommerce_olap.db
--- Bagimlilik: ecommerce_oltp.db yuklu ve temizlenmis olmali
+-- create_schema_star.sql
+-- OLAP Star Schema (Data Warehouse layer)
+-- Tables: DimCustomer, DimProduct, DimDate, FactSales
+-- Target: ecommerce_olap.db
+-- Dependencies: ecommerce_oltp.db loaded and cleaned
 -- ============================================================
 
 PRAGMA foreign_keys = ON;
 
 -- ------------------------------------------------------------
--- Mevcut tablolari temizle (idempotent)
--- FK bagimliligi nedeniyle once Fact, sonra Dim
+-- Drop existing tables (idempotent)
+-- Fact first, then dimensions (FK order)
 -- ------------------------------------------------------------
 DROP TABLE IF EXISTS FactSales;
 DROP TABLE IF EXISTS DimCustomer;
@@ -19,17 +19,16 @@ DROP TABLE IF EXISTS DimDate;
 
 -- ------------------------------------------------------------
 -- Dimension 1: DimDate
--- Tarih boyutu — zaman serisi analizlerinin temelidir
--- Python ile generate edilip yuklenecek
+-- Foundation for time-series analysis; populated via Python
 -- ------------------------------------------------------------
 CREATE TABLE DimDate (
-    date_key    INTEGER PRIMARY KEY,   -- YYYYMMDD formati (20091201)
+    date_key    INTEGER PRIMARY KEY,   -- YYYYMMDD format (e.g. 20091201)
     full_date   TEXT    NOT NULL UNIQUE,
     day         INTEGER NOT NULL,
     month       INTEGER NOT NULL,
     year        INTEGER NOT NULL,
     quarter     INTEGER NOT NULL,
-    day_of_week INTEGER NOT NULL,      -- 0=Pazartesi, 6=Pazar
+    day_of_week INTEGER NOT NULL,      -- 0=Monday, 6=Sunday
     day_name    TEXT    NOT NULL,
     month_name  TEXT    NOT NULL,
     is_weekend  INTEGER NOT NULL DEFAULT 0
@@ -37,7 +36,6 @@ CREATE TABLE DimDate (
 
 -- ------------------------------------------------------------
 -- Dimension 2: DimCustomer
--- Musteri boyutu
 -- ------------------------------------------------------------
 CREATE TABLE DimCustomer (
     customer_key INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -48,7 +46,6 @@ CREATE TABLE DimCustomer (
 
 -- ------------------------------------------------------------
 -- Dimension 3: DimProduct
--- Urun boyutu
 -- ------------------------------------------------------------
 CREATE TABLE DimProduct (
     product_key  INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -58,8 +55,8 @@ CREATE TABLE DimProduct (
 );
 
 -- ------------------------------------------------------------
--- Fact Tablosu: FactSales
--- Her satis kalemi icin bir satir; Dimension tablolara FK
+-- Fact Table: FactSales
+-- One row per line item; FK references to dimension tables
 -- ------------------------------------------------------------
 CREATE TABLE FactSales (
     fact_id      INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -76,7 +73,7 @@ CREATE TABLE FactSales (
 );
 
 -- ------------------------------------------------------------
--- Star Schema indexleri (OLAP sorgu performansi icin)
+-- Star schema indexes (OLAP query performance)
 -- ------------------------------------------------------------
 CREATE INDEX IF NOT EXISTS idx_fact_customer ON FactSales(customer_key);
 CREATE INDEX IF NOT EXISTS idx_fact_product  ON FactSales(product_key);

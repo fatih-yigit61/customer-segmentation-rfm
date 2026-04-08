@@ -1,14 +1,14 @@
 -- ============================================================
--- Dosya  : rfm_view.sql
--- Amac   : Musteri bazli RFM metrikleri hesaplayan SQL VIEW
--- Hedef  : ecommerce_oltp.db
--- NOT    : Referans tarihi Python tarafindan dinamik gonderilir
---          Bu nedenle bu dosya VIEW yerine sorgu sablonu olarak kullanilir
+-- rfm_view.sql
+-- SQL VIEW for customer-level RFM metrics
+-- Target: ecommerce_oltp.db
+-- NOTE: Reference date is injected dynamically via Python,
+--       so this file serves as a query template
 -- ============================================================
 
 -- ─────────────────────────────────────────────────────────────
--- RFM VIEW (Sabit referans tarihi ile)
--- Notebook'ta bu VIEW dinamik parametreyle kullanilir
+-- RFM VIEW (hardcoded reference date)
+-- In notebooks, this is used with a dynamic parameter instead
 -- ─────────────────────────────────────────────────────────────
 DROP VIEW IF EXISTS rfm_raw;
 
@@ -16,16 +16,15 @@ CREATE VIEW rfm_raw AS
 SELECT
     i.customer_id,
 
-    -- Recency: Son alinverisin uzerinden gecen gun sayisi
-    -- Referans tarih olarak 2011-12-10 kullanilir
+    -- Recency: days since last purchase (reference: 2011-12-10)
     CAST(
         julianday('2011-12-10') - julianday(MAX(i.invoice_date))
     AS INTEGER) AS recency,
 
-    -- Frequency: Benzersiz fatura sayisi
+    -- Frequency: distinct invoice count
     COUNT(DISTINCT i.invoice_no) AS frequency,
 
-    -- Monetary: Toplam harcama
+    -- Monetary: total spend
     ROUND(SUM(ii.total_price), 2) AS monetary
 
 FROM Invoices i
@@ -39,7 +38,7 @@ GROUP BY
     i.customer_id;
 
 -- ─────────────────────────────────────────────────────────────
--- Kontrol sorgusu
+-- Verification query (commented out)
 -- ─────────────────────────────────────────────────────────────
 -- SELECT
 --     COUNT(*) AS musteri_sayisi,

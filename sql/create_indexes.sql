@@ -1,62 +1,60 @@
 -- ============================================================
--- Dosya  : create_indexes.sql
--- Amac   : OLTP veritabanina performans indexleri ekle
--- Hedef  : ecommerce_oltp.db
--- NOT    : Bu dosya veri yukleme TAMAMLANDIKTAN SONRA calistirilmali
---          (Yukleme sirasinda index her INSERT'ta guncellenerek yavaslatir)
+-- create_indexes.sql
+-- Performance indexes for the OLTP database
+-- Target: ecommerce_oltp.db
+-- NOTE: Run AFTER data loading completes
+--       (indexes slow down bulk INSERTs if created beforehand)
 -- ============================================================
 
 -- ─────────────────────────────────────────────────────────────
--- InvoiceItems tablosu indexleri
--- En sik JOIN ve WHERE koşullarinda kullanilan sutunlar
+-- InvoiceItems indexes
 -- ─────────────────────────────────────────────────────────────
 
--- Fatura bazli arama (JOIN Invoices icin)
+-- JOIN to Invoices
 CREATE INDEX IF NOT EXISTS idx_items_invoice
     ON InvoiceItems(invoice_no);
 
--- Urun bazli arama (JOIN Products icin)
+-- JOIN to Products
 CREATE INDEX IF NOT EXISTS idx_items_stock
     ON InvoiceItems(stock_code);
 
--- Toplam fiyat filtreleme (gelir sorguları icin)
+-- Revenue filtering queries
 CREATE INDEX IF NOT EXISTS idx_items_total_price
     ON InvoiceItems(total_price);
 
--- Composite index: fatura + urun birlikte arandiginda
+-- Composite: invoice + product lookups
 CREATE INDEX IF NOT EXISTS idx_items_invoice_stock
     ON InvoiceItems(invoice_no, stock_code);
 
 -- ─────────────────────────────────────────────────────────────
--- Invoices tablosu indexleri
+-- Invoices indexes
 -- ─────────────────────────────────────────────────────────────
 
--- Musteri bazli arama (RFM ve musteri sorgulari icin kritik)
+-- Critical for RFM and customer-level queries
 CREATE INDEX IF NOT EXISTS idx_invoices_customer
     ON Invoices(customer_id);
 
--- Tarih bazli arama (zaman serisi sorgulari icin)
+-- Time-series queries
 CREATE INDEX IF NOT EXISTS idx_invoices_date
     ON Invoices(invoice_date);
 
--- Iptal filtresi (WHERE is_cancelled = 0 cok kullaniliyor)
+-- Cancellation filter (WHERE is_cancelled = 0 is used frequently)
 CREATE INDEX IF NOT EXISTS idx_invoices_cancelled
     ON Invoices(is_cancelled);
 
--- Composite: musteri + tarih birlikte (RFM Recency icin)
+-- Composite: customer + date (RFM Recency calculation)
 CREATE INDEX IF NOT EXISTS idx_invoices_customer_date
     ON Invoices(customer_id, invoice_date);
 
 -- ─────────────────────────────────────────────────────────────
--- Customers tablosu indexleri
+-- Customers indexes
 -- ─────────────────────────────────────────────────────────────
 
--- Ulke bazli arama
 CREATE INDEX IF NOT EXISTS idx_customers_country
     ON Customers(country_id);
 
 -- ─────────────────────────────────────────────────────────────
--- Countries tablosu indexleri
+-- Countries indexes
 -- ─────────────────────────────────────────────────────────────
 
 CREATE INDEX IF NOT EXISTS idx_countries_name

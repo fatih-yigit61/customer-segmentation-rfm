@@ -1,13 +1,12 @@
 -- ============================================================
--- Dosya  : olap_queries.sql
--- Amac   : Star Schema uzerinden OLAP tarz analiz sorgulari
--- Hedef  : ecommerce_olap.db
--- Bagimlilik: create_schema_star.sql + ETL tamamlanmis olmali
+-- olap_queries.sql
+-- OLAP-style analytical queries on the Star Schema
+-- Target: ecommerce_olap.db
+-- Dependencies: create_schema_star.sql + ETL completed
 -- ============================================================
 
 -- ─────────────────────────────────────────────────────────────
--- 1. Aylik Satis Trendi
---    DimDate boyutu sayesinde tek sorguyla
+-- 1. Monthly Sales Trend
 -- ─────────────────────────────────────────────────────────────
 SELECT
     d.year,
@@ -24,7 +23,7 @@ GROUP BY d.year, d.month
 ORDER BY d.year, d.month;
 
 -- ─────────────────────────────────────────────────────────────
--- 2. Ulke ve Ceyrek Bazli Gelir Analizi
+-- 2. Revenue by Country and Quarter
 -- ─────────────────────────────────────────────────────────────
 SELECT
     c.country_name,
@@ -40,10 +39,10 @@ GROUP BY c.country_name, d.year, d.quarter
 ORDER BY ceyreklik_gelir DESC;
 
 -- ─────────────────────────────────────────────────────────────
--- 3. Hafta Ici vs Hafta Sonu Satis Analizi
+-- 3. Weekday vs Weekend Sales
 -- ─────────────────────────────────────────────────────────────
 SELECT
-    CASE d.is_weekend WHEN 1 THEN 'Hafta Sonu' ELSE 'Hafta Ici' END AS gun_tipi,
+    CASE d.is_weekend WHEN 1 THEN 'Weekend' ELSE 'Weekday' END AS gun_tipi,
     COUNT(*)                       AS toplam_kalem,
     COUNT(DISTINCT f.invoice_no)   AS fatura_sayisi,
     ROUND(SUM(f.total_amount), 2)  AS toplam_gelir,
@@ -53,7 +52,7 @@ JOIN DimDate d ON f.date_key = d.date_key
 GROUP BY d.is_weekend;
 
 -- ─────────────────────────────────────────────────────────────
--- 4. En Cok Satan Urunler (Top 20)
+-- 4. Top 20 Best-Selling Products
 -- ─────────────────────────────────────────────────────────────
 SELECT
     p.stock_code,
@@ -68,7 +67,7 @@ ORDER BY toplam_adet DESC
 LIMIT 20;
 
 -- ─────────────────────────────────────────────────────────────
--- 5. Musteri Bazli Yillik Karsilastirma (OLAP Pivot)
+-- 5. Year-over-Year Revenue by Country (OLAP Pivot)
 -- ─────────────────────────────────────────────────────────────
 SELECT
     c.country_name,
@@ -85,7 +84,7 @@ ORDER BY toplam_gelir DESC
 LIMIT 15;
 
 -- ─────────────────────────────────────────────────────────────
--- 6. Ortalama Siparis Degeri (AOV) — Aylik Trend
+-- 6. Average Order Value (AOV) -- Monthly Trend
 -- ─────────────────────────────────────────────────────────────
 SELECT
     d.year,

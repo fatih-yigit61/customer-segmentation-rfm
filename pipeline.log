@@ -378,3 +378,317 @@
 2026-04-08 17:39:02,126 [INFO] matplotlib.category: Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
 2026-04-08 17:39:02,126 [INFO] matplotlib.category: Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
 2026-04-08 17:39:02,143 [INFO] matplotlib.category: Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-04-08 19:15:17,600 [INFO] db_utils: Commit basarili: ecommerce_oltp.db
+2026-04-08 19:16:00,968 [INFO] db_utils: SQL dosyasi calistirildi: create_indexes.sql
+2026-04-08 19:16:00,969 [INFO] db_utils: Commit basarili: ecommerce_oltp.db
+2026-04-08 19:16:00,996 [INFO] db_utils: Commit basarili: ecommerce_oltp.db
+2026-04-08 19:17:41,327 [INFO] db_utils: Commit basarili: ecommerce_oltp.db
+2026-04-08 19:18:30,771 [INFO] db_utils: Commit basarili: ecommerce_oltp.db
+2026-04-08 19:19:07,850 [INFO] db_utils: SQL dosyasi calistirildi: create_indexes.sql
+2026-04-08 19:19:07,850 [INFO] db_utils: Commit basarili: ecommerce_oltp.db
+2026-04-08 19:19:07,875 [INFO] db_utils: Commit basarili: ecommerce_oltp.db
+2026-04-08 19:20:40,093 [INFO] db_utils: Commit basarili: ecommerce_oltp.db
+2026-04-08 20:59:58,409 [INFO] db_utils: SQL file executed: create_schema_oltp.sql
+2026-04-08 20:59:58,410 [INFO] db_utils: Commit successful: ecommerce_oltp.db
+2026-04-08 20:59:59,761 [INFO] db_utils: SQLite bulk-load PRAGMA settings activated.
+2026-04-08 20:59:59,765 [INFO] db_utils: SQLite PRAGMA defaults restored.
+2026-04-08 20:59:59,765 [INFO] db_utils: Commit successful: ecommerce_oltp.db
+2026-04-08 20:59:59,777 [INFO] db_utils: Commit successful: ecommerce_oltp.db
+2026-04-08 20:59:59,950 [INFO] db_utils: SQLite bulk-load PRAGMA settings activated.
+2026-04-08 20:59:59,957 [INFO] db_utils:   Products: 5000/5305 rows loaded.
+2026-04-08 20:59:59,959 [INFO] db_utils:   Products: 5305/5305 rows loaded.
+2026-04-08 20:59:59,962 [INFO] db_utils: Products: Loading complete. Total: 5305 rows.
+2026-04-08 20:59:59,963 [INFO] db_utils: SQLite PRAGMA defaults restored.
+2026-04-08 20:59:59,963 [INFO] db_utils: Commit successful: ecommerce_oltp.db
+2026-04-08 21:00:00,020 [INFO] db_utils: SQLite bulk-load PRAGMA settings activated.
+2026-04-08 21:00:00,025 [INFO] db_utils:   Customers: 5000/5942 rows loaded.
+2026-04-08 21:00:00,027 [INFO] db_utils:   Customers: 5942/5942 rows loaded.
+2026-04-08 21:00:00,029 [INFO] db_utils: Customers: Loading complete. Total: 5942 rows.
+2026-04-08 21:00:00,029 [INFO] db_utils: SQLite PRAGMA defaults restored.
+2026-04-08 21:00:00,030 [INFO] db_utils: Commit successful: ecommerce_oltp.db
+2026-04-08 21:00:00,208 [INFO] db_utils: SQLite bulk-load PRAGMA settings activated.
+2026-04-08 21:00:00,216 [INFO] db_utils:   Invoices: 5000/44876 rows loaded.
+2026-04-08 21:00:00,224 [INFO] db_utils:   Invoices: 10000/44876 rows loaded.
+2026-04-08 21:00:00,233 [INFO] db_utils:   Invoices: 15000/44876 rows loaded.
+2026-04-08 21:00:00,245 [INFO] db_utils:   Invoices: 20000/44876 rows loaded.
+2026-04-08 21:00:00,254 [INFO] db_utils:   Invoices: 25000/44876 rows loaded.
+2026-04-08 21:00:00,262 [INFO] db_utils:   Invoices: 30000/44876 rows loaded.
+2026-04-08 21:00:00,273 [INFO] db_utils:   Invoices: 35000/44876 rows loaded.
+2026-04-08 21:00:00,280 [INFO] db_utils:   Invoices: 40000/44876 rows loaded.
+2026-04-08 21:00:00,292 [INFO] db_utils:   Invoices: 44876/44876 rows loaded.
+2026-04-08 21:00:00,300 [INFO] db_utils: Invoices: Loading complete. Total: 44876 rows.
+2026-04-08 21:00:00,300 [INFO] db_utils: SQLite PRAGMA defaults restored.
+2026-04-08 21:00:00,301 [INFO] db_utils: Commit successful: ecommerce_oltp.db
+2026-04-08 21:00:00,478 [INFO] db_utils: Commit successful: ecommerce_oltp.db
+2026-04-08 21:00:01,164 [INFO] db_utils: SQLite bulk-load PRAGMA settings activated.
+2026-04-08 21:00:01,174 [INFO] db_utils:   InvoiceItems: 5000/824364 rows loaded.
+2026-04-08 21:00:01,183 [INFO] db_utils:   InvoiceItems: 10000/824364 rows loaded.
+2026-04-08 21:00:01,193 [INFO] db_utils:   InvoiceItems: 15000/824364 rows loaded.
+2026-04-08 21:00:01,203 [INFO] db_utils:   InvoiceItems: 20000/824364 rows loaded.
+2026-04-08 21:00:01,212 [INFO] db_utils:   InvoiceItems: 25000/824364 rows loaded.
+2026-04-08 21:00:01,221 [INFO] db_utils:   InvoiceItems: 30000/824364 rows loaded.
+2026-04-08 21:00:01,231 [INFO] db_utils:   InvoiceItems: 35000/824364 rows loaded.
+2026-04-08 21:00:01,240 [INFO] db_utils:   InvoiceItems: 40000/824364 rows loaded.
+2026-04-08 21:00:01,249 [INFO] db_utils:   InvoiceItems: 45000/824364 rows loaded.
+2026-04-08 21:00:01,259 [INFO] db_utils:   InvoiceItems: 50000/824364 rows loaded.
+2026-04-08 21:00:01,268 [INFO] db_utils:   InvoiceItems: 55000/824364 rows loaded.
+2026-04-08 21:00:01,278 [INFO] db_utils:   InvoiceItems: 60000/824364 rows loaded.
+2026-04-08 21:00:01,288 [INFO] db_utils:   InvoiceItems: 65000/824364 rows loaded.
+2026-04-08 21:00:01,298 [INFO] db_utils:   InvoiceItems: 70000/824364 rows loaded.
+2026-04-08 21:00:01,308 [INFO] db_utils:   InvoiceItems: 75000/824364 rows loaded.
+2026-04-08 21:00:01,322 [INFO] db_utils:   InvoiceItems: 80000/824364 rows loaded.
+2026-04-08 21:00:01,332 [INFO] db_utils:   InvoiceItems: 85000/824364 rows loaded.
+2026-04-08 21:00:01,341 [INFO] db_utils:   InvoiceItems: 90000/824364 rows loaded.
+2026-04-08 21:00:01,350 [INFO] db_utils:   InvoiceItems: 95000/824364 rows loaded.
+2026-04-08 21:00:01,360 [INFO] db_utils:   InvoiceItems: 100000/824364 rows loaded.
+2026-04-08 21:00:01,371 [INFO] db_utils:   InvoiceItems: 105000/824364 rows loaded.
+2026-04-08 21:00:01,381 [INFO] db_utils:   InvoiceItems: 110000/824364 rows loaded.
+2026-04-08 21:00:01,391 [INFO] db_utils:   InvoiceItems: 115000/824364 rows loaded.
+2026-04-08 21:00:01,400 [INFO] db_utils:   InvoiceItems: 120000/824364 rows loaded.
+2026-04-08 21:00:01,410 [INFO] db_utils:   InvoiceItems: 125000/824364 rows loaded.
+2026-04-08 21:00:01,419 [INFO] db_utils:   InvoiceItems: 130000/824364 rows loaded.
+2026-04-08 21:00:01,428 [INFO] db_utils:   InvoiceItems: 135000/824364 rows loaded.
+2026-04-08 21:00:01,438 [INFO] db_utils:   InvoiceItems: 140000/824364 rows loaded.
+2026-04-08 21:00:01,448 [INFO] db_utils:   InvoiceItems: 145000/824364 rows loaded.
+2026-04-08 21:00:01,458 [INFO] db_utils:   InvoiceItems: 150000/824364 rows loaded.
+2026-04-08 21:00:01,467 [INFO] db_utils:   InvoiceItems: 155000/824364 rows loaded.
+2026-04-08 21:00:01,476 [INFO] db_utils:   InvoiceItems: 160000/824364 rows loaded.
+2026-04-08 21:00:01,486 [INFO] db_utils:   InvoiceItems: 165000/824364 rows loaded.
+2026-04-08 21:00:01,496 [INFO] db_utils:   InvoiceItems: 170000/824364 rows loaded.
+2026-04-08 21:00:01,506 [INFO] db_utils:   InvoiceItems: 175000/824364 rows loaded.
+2026-04-08 21:00:01,515 [INFO] db_utils:   InvoiceItems: 180000/824364 rows loaded.
+2026-04-08 21:00:01,526 [INFO] db_utils:   InvoiceItems: 185000/824364 rows loaded.
+2026-04-08 21:00:01,535 [INFO] db_utils:   InvoiceItems: 190000/824364 rows loaded.
+2026-04-08 21:00:01,545 [INFO] db_utils:   InvoiceItems: 195000/824364 rows loaded.
+2026-04-08 21:00:01,555 [INFO] db_utils:   InvoiceItems: 200000/824364 rows loaded.
+2026-04-08 21:00:01,564 [INFO] db_utils:   InvoiceItems: 205000/824364 rows loaded.
+2026-04-08 21:00:01,575 [INFO] db_utils:   InvoiceItems: 210000/824364 rows loaded.
+2026-04-08 21:00:01,584 [INFO] db_utils:   InvoiceItems: 215000/824364 rows loaded.
+2026-04-08 21:00:01,595 [INFO] db_utils:   InvoiceItems: 220000/824364 rows loaded.
+2026-04-08 21:00:01,605 [INFO] db_utils:   InvoiceItems: 225000/824364 rows loaded.
+2026-04-08 21:00:01,614 [INFO] db_utils:   InvoiceItems: 230000/824364 rows loaded.
+2026-04-08 21:00:01,624 [INFO] db_utils:   InvoiceItems: 235000/824364 rows loaded.
+2026-04-08 21:00:01,633 [INFO] db_utils:   InvoiceItems: 240000/824364 rows loaded.
+2026-04-08 21:00:01,644 [INFO] db_utils:   InvoiceItems: 245000/824364 rows loaded.
+2026-04-08 21:00:01,653 [INFO] db_utils:   InvoiceItems: 250000/824364 rows loaded.
+2026-04-08 21:00:01,663 [INFO] db_utils:   InvoiceItems: 255000/824364 rows loaded.
+2026-04-08 21:00:01,674 [INFO] db_utils:   InvoiceItems: 260000/824364 rows loaded.
+2026-04-08 21:00:01,683 [INFO] db_utils:   InvoiceItems: 265000/824364 rows loaded.
+2026-04-08 21:00:01,692 [INFO] db_utils:   InvoiceItems: 270000/824364 rows loaded.
+2026-04-08 21:00:01,701 [INFO] db_utils:   InvoiceItems: 275000/824364 rows loaded.
+2026-04-08 21:00:01,711 [INFO] db_utils:   InvoiceItems: 280000/824364 rows loaded.
+2026-04-08 21:00:01,722 [INFO] db_utils:   InvoiceItems: 285000/824364 rows loaded.
+2026-04-08 21:00:01,731 [INFO] db_utils:   InvoiceItems: 290000/824364 rows loaded.
+2026-04-08 21:00:01,740 [INFO] db_utils:   InvoiceItems: 295000/824364 rows loaded.
+2026-04-08 21:00:01,750 [INFO] db_utils:   InvoiceItems: 300000/824364 rows loaded.
+2026-04-08 21:00:01,760 [INFO] db_utils:   InvoiceItems: 305000/824364 rows loaded.
+2026-04-08 21:00:01,769 [INFO] db_utils:   InvoiceItems: 310000/824364 rows loaded.
+2026-04-08 21:00:01,780 [INFO] db_utils:   InvoiceItems: 315000/824364 rows loaded.
+2026-04-08 21:00:01,790 [INFO] db_utils:   InvoiceItems: 320000/824364 rows loaded.
+2026-04-08 21:00:01,799 [INFO] db_utils:   InvoiceItems: 325000/824364 rows loaded.
+2026-04-08 21:00:01,809 [INFO] db_utils:   InvoiceItems: 330000/824364 rows loaded.
+2026-04-08 21:00:01,818 [INFO] db_utils:   InvoiceItems: 335000/824364 rows loaded.
+2026-04-08 21:00:01,828 [INFO] db_utils:   InvoiceItems: 340000/824364 rows loaded.
+2026-04-08 21:00:01,839 [INFO] db_utils:   InvoiceItems: 345000/824364 rows loaded.
+2026-04-08 21:00:01,848 [INFO] db_utils:   InvoiceItems: 350000/824364 rows loaded.
+2026-04-08 21:00:01,858 [INFO] db_utils:   InvoiceItems: 355000/824364 rows loaded.
+2026-04-08 21:00:01,867 [INFO] db_utils:   InvoiceItems: 360000/824364 rows loaded.
+2026-04-08 21:00:01,876 [INFO] db_utils:   InvoiceItems: 365000/824364 rows loaded.
+2026-04-08 21:00:01,885 [INFO] db_utils:   InvoiceItems: 370000/824364 rows loaded.
+2026-04-08 21:00:01,896 [INFO] db_utils:   InvoiceItems: 375000/824364 rows loaded.
+2026-04-08 21:00:01,906 [INFO] db_utils:   InvoiceItems: 380000/824364 rows loaded.
+2026-04-08 21:00:01,915 [INFO] db_utils:   InvoiceItems: 385000/824364 rows loaded.
+2026-04-08 21:00:01,925 [INFO] db_utils:   InvoiceItems: 390000/824364 rows loaded.
+2026-04-08 21:00:01,934 [INFO] db_utils:   InvoiceItems: 395000/824364 rows loaded.
+2026-04-08 21:00:01,944 [INFO] db_utils:   InvoiceItems: 400000/824364 rows loaded.
+2026-04-08 21:00:01,954 [INFO] db_utils:   InvoiceItems: 405000/824364 rows loaded.
+2026-04-08 21:00:01,964 [INFO] db_utils:   InvoiceItems: 410000/824364 rows loaded.
+2026-04-08 21:00:01,974 [INFO] db_utils:   InvoiceItems: 415000/824364 rows loaded.
+2026-04-08 21:00:01,983 [INFO] db_utils:   InvoiceItems: 420000/824364 rows loaded.
+2026-04-08 21:00:01,993 [INFO] db_utils:   InvoiceItems: 425000/824364 rows loaded.
+2026-04-08 21:00:02,003 [INFO] db_utils:   InvoiceItems: 430000/824364 rows loaded.
+2026-04-08 21:00:02,012 [INFO] db_utils:   InvoiceItems: 435000/824364 rows loaded.
+2026-04-08 21:00:02,022 [INFO] db_utils:   InvoiceItems: 440000/824364 rows loaded.
+2026-04-08 21:00:02,031 [INFO] db_utils:   InvoiceItems: 445000/824364 rows loaded.
+2026-04-08 21:00:02,041 [INFO] db_utils:   InvoiceItems: 450000/824364 rows loaded.
+2026-04-08 21:00:02,051 [INFO] db_utils:   InvoiceItems: 455000/824364 rows loaded.
+2026-04-08 21:00:02,060 [INFO] db_utils:   InvoiceItems: 460000/824364 rows loaded.
+2026-04-08 21:00:02,070 [INFO] db_utils:   InvoiceItems: 465000/824364 rows loaded.
+2026-04-08 21:00:02,079 [INFO] db_utils:   InvoiceItems: 470000/824364 rows loaded.
+2026-04-08 21:00:02,089 [INFO] db_utils:   InvoiceItems: 475000/824364 rows loaded.
+2026-04-08 21:00:02,098 [INFO] db_utils:   InvoiceItems: 480000/824364 rows loaded.
+2026-04-08 21:00:02,108 [INFO] db_utils:   InvoiceItems: 485000/824364 rows loaded.
+2026-04-08 21:00:02,117 [INFO] db_utils:   InvoiceItems: 490000/824364 rows loaded.
+2026-04-08 21:00:02,127 [INFO] db_utils:   InvoiceItems: 495000/824364 rows loaded.
+2026-04-08 21:00:02,137 [INFO] db_utils:   InvoiceItems: 500000/824364 rows loaded.
+2026-04-08 21:00:02,146 [INFO] db_utils:   InvoiceItems: 505000/824364 rows loaded.
+2026-04-08 21:00:02,156 [INFO] db_utils:   InvoiceItems: 510000/824364 rows loaded.
+2026-04-08 21:00:02,166 [INFO] db_utils:   InvoiceItems: 515000/824364 rows loaded.
+2026-04-08 21:00:02,176 [INFO] db_utils:   InvoiceItems: 520000/824364 rows loaded.
+2026-04-08 21:00:02,185 [INFO] db_utils:   InvoiceItems: 525000/824364 rows loaded.
+2026-04-08 21:00:02,195 [INFO] db_utils:   InvoiceItems: 530000/824364 rows loaded.
+2026-04-08 21:00:02,204 [INFO] db_utils:   InvoiceItems: 535000/824364 rows loaded.
+2026-04-08 21:00:02,213 [INFO] db_utils:   InvoiceItems: 540000/824364 rows loaded.
+2026-04-08 21:00:02,222 [INFO] db_utils:   InvoiceItems: 545000/824364 rows loaded.
+2026-04-08 21:00:02,231 [INFO] db_utils:   InvoiceItems: 550000/824364 rows loaded.
+2026-04-08 21:00:02,242 [INFO] db_utils:   InvoiceItems: 555000/824364 rows loaded.
+2026-04-08 21:00:02,251 [INFO] db_utils:   InvoiceItems: 560000/824364 rows loaded.
+2026-04-08 21:00:02,260 [INFO] db_utils:   InvoiceItems: 565000/824364 rows loaded.
+2026-04-08 21:00:02,269 [INFO] db_utils:   InvoiceItems: 570000/824364 rows loaded.
+2026-04-08 21:00:02,278 [INFO] db_utils:   InvoiceItems: 575000/824364 rows loaded.
+2026-04-08 21:00:02,289 [INFO] db_utils:   InvoiceItems: 580000/824364 rows loaded.
+2026-04-08 21:00:02,298 [INFO] db_utils:   InvoiceItems: 585000/824364 rows loaded.
+2026-04-08 21:00:02,307 [INFO] db_utils:   InvoiceItems: 590000/824364 rows loaded.
+2026-04-08 21:00:02,316 [INFO] db_utils:   InvoiceItems: 595000/824364 rows loaded.
+2026-04-08 21:00:02,326 [INFO] db_utils:   InvoiceItems: 600000/824364 rows loaded.
+2026-04-08 21:00:02,335 [INFO] db_utils:   InvoiceItems: 605000/824364 rows loaded.
+2026-04-08 21:00:02,344 [INFO] db_utils:   InvoiceItems: 610000/824364 rows loaded.
+2026-04-08 21:00:02,353 [INFO] db_utils:   InvoiceItems: 615000/824364 rows loaded.
+2026-04-08 21:00:02,362 [INFO] db_utils:   InvoiceItems: 620000/824364 rows loaded.
+2026-04-08 21:00:02,372 [INFO] db_utils:   InvoiceItems: 625000/824364 rows loaded.
+2026-04-08 21:00:02,381 [INFO] db_utils:   InvoiceItems: 630000/824364 rows loaded.
+2026-04-08 21:00:02,390 [INFO] db_utils:   InvoiceItems: 635000/824364 rows loaded.
+2026-04-08 21:00:02,399 [INFO] db_utils:   InvoiceItems: 640000/824364 rows loaded.
+2026-04-08 21:00:02,408 [INFO] db_utils:   InvoiceItems: 645000/824364 rows loaded.
+2026-04-08 21:00:02,417 [INFO] db_utils:   InvoiceItems: 650000/824364 rows loaded.
+2026-04-08 21:00:02,426 [INFO] db_utils:   InvoiceItems: 655000/824364 rows loaded.
+2026-04-08 21:00:02,434 [INFO] db_utils:   InvoiceItems: 660000/824364 rows loaded.
+2026-04-08 21:00:02,444 [INFO] db_utils:   InvoiceItems: 665000/824364 rows loaded.
+2026-04-08 21:00:02,453 [INFO] db_utils:   InvoiceItems: 670000/824364 rows loaded.
+2026-04-08 21:00:02,462 [INFO] db_utils:   InvoiceItems: 675000/824364 rows loaded.
+2026-04-08 21:00:02,471 [INFO] db_utils:   InvoiceItems: 680000/824364 rows loaded.
+2026-04-08 21:00:02,480 [INFO] db_utils:   InvoiceItems: 685000/824364 rows loaded.
+2026-04-08 21:00:02,489 [INFO] db_utils:   InvoiceItems: 690000/824364 rows loaded.
+2026-04-08 21:00:02,499 [INFO] db_utils:   InvoiceItems: 695000/824364 rows loaded.
+2026-04-08 21:00:02,508 [INFO] db_utils:   InvoiceItems: 700000/824364 rows loaded.
+2026-04-08 21:00:02,517 [INFO] db_utils:   InvoiceItems: 705000/824364 rows loaded.
+2026-04-08 21:00:02,526 [INFO] db_utils:   InvoiceItems: 710000/824364 rows loaded.
+2026-04-08 21:00:02,535 [INFO] db_utils:   InvoiceItems: 715000/824364 rows loaded.
+2026-04-08 21:00:02,544 [INFO] db_utils:   InvoiceItems: 720000/824364 rows loaded.
+2026-04-08 21:00:02,553 [INFO] db_utils:   InvoiceItems: 725000/824364 rows loaded.
+2026-04-08 21:00:02,562 [INFO] db_utils:   InvoiceItems: 730000/824364 rows loaded.
+2026-04-08 21:00:02,571 [INFO] db_utils:   InvoiceItems: 735000/824364 rows loaded.
+2026-04-08 21:00:02,582 [INFO] db_utils:   InvoiceItems: 740000/824364 rows loaded.
+2026-04-08 21:00:02,592 [INFO] db_utils:   InvoiceItems: 745000/824364 rows loaded.
+2026-04-08 21:00:02,601 [INFO] db_utils:   InvoiceItems: 750000/824364 rows loaded.
+2026-04-08 21:00:02,610 [INFO] db_utils:   InvoiceItems: 755000/824364 rows loaded.
+2026-04-08 21:00:02,620 [INFO] db_utils:   InvoiceItems: 760000/824364 rows loaded.
+2026-04-08 21:00:02,628 [INFO] db_utils:   InvoiceItems: 765000/824364 rows loaded.
+2026-04-08 21:00:02,638 [INFO] db_utils:   InvoiceItems: 770000/824364 rows loaded.
+2026-04-08 21:00:02,646 [INFO] db_utils:   InvoiceItems: 775000/824364 rows loaded.
+2026-04-08 21:00:02,656 [INFO] db_utils:   InvoiceItems: 780000/824364 rows loaded.
+2026-04-08 21:00:02,665 [INFO] db_utils:   InvoiceItems: 785000/824364 rows loaded.
+2026-04-08 21:00:02,674 [INFO] db_utils:   InvoiceItems: 790000/824364 rows loaded.
+2026-04-08 21:00:02,683 [INFO] db_utils:   InvoiceItems: 795000/824364 rows loaded.
+2026-04-08 21:00:02,692 [INFO] db_utils:   InvoiceItems: 800000/824364 rows loaded.
+2026-04-08 21:00:02,701 [INFO] db_utils:   InvoiceItems: 805000/824364 rows loaded.
+2026-04-08 21:00:02,710 [INFO] db_utils:   InvoiceItems: 810000/824364 rows loaded.
+2026-04-08 21:00:02,719 [INFO] db_utils:   InvoiceItems: 815000/824364 rows loaded.
+2026-04-08 21:00:02,728 [INFO] db_utils:   InvoiceItems: 820000/824364 rows loaded.
+2026-04-08 21:00:02,736 [INFO] db_utils:   InvoiceItems: 824364/824364 rows loaded.
+2026-04-08 21:00:03,049 [INFO] db_utils: InvoiceItems: Loading complete. Total: 824364 rows.
+2026-04-08 21:00:03,050 [INFO] db_utils: SQLite PRAGMA defaults restored.
+2026-04-08 21:00:03,050 [INFO] db_utils: Commit successful: ecommerce_oltp.db
+2026-04-08 21:00:03,090 [INFO] db_utils: Commit successful: ecommerce_oltp.db
+2026-04-08 21:00:03,503 [INFO] db_utils: Commit successful: ecommerce_oltp.db
+2026-04-08 21:00:04,347 [INFO] db_utils: Commit successful: ecommerce_oltp.db
+2026-04-08 21:00:04,373 [INFO] db_utils: Commit successful: ecommerce_oltp.db
+2026-04-08 21:00:20,342 [INFO] db_utils: Backup created: C:\Users\W10\Desktop\Customer Segmentation from E-Commerce Transaction Data Using RFM Analysis and Clustering\data\database\backups\ecommerce_oltp_20260408_210020.db
+2026-04-08 21:00:23,366 [INFO] db_utils: Commit successful: ecommerce_oltp.db
+2026-04-08 21:00:23,428 [INFO] db_utils: Commit successful: ecommerce_oltp.db
+2026-04-08 21:00:27,946 [INFO] db_utils: SQL file executed: data_cleaning_queries.sql
+2026-04-08 21:00:27,947 [INFO] db_utils: Commit successful: ecommerce_oltp.db
+2026-04-08 21:00:28,238 [INFO] db_utils: Commit successful: ecommerce_oltp.db
+2026-04-08 21:00:29,200 [INFO] data_validation:   [PASS] 'CustomerID' no nulls: 0 NULL values found
+2026-04-08 21:00:29,217 [INFO] data_validation:   [PASS] 'Invoice' no nulls: 0 NULL values found
+2026-04-08 21:00:29,232 [INFO] data_validation:   [PASS] 'StockCode' no nulls: 0 NULL values found
+2026-04-08 21:00:29,234 [INFO] data_validation:   [PASS] 'Quantity' positive values: 0 zero/negative values found
+2026-04-08 21:00:29,236 [INFO] data_validation:   [PASS] 'Price' positive values: 0 zero/negative values found
+2026-04-08 21:00:29,238 [INFO] data_validation:   [PASS] 'TotalPrice' positive values: 0 zero/negative values found
+2026-04-08 21:00:29,380 [INFO] data_validation:   [PASS] 'Invoice' no cancelled invoices: 0 cancelled invoices found
+2026-04-08 21:00:29,411 [INFO] data_validation:   [PASS] 'InvoiceDate' date range [2009-01-01, 2012-12-31]: 0 out-of-range records found
+2026-04-08 21:00:29,412 [INFO] data_validation:   [PASS] Minimum row count (>= 500000): Actual row count: 779421
+2026-04-08 21:00:29,755 [INFO] db_utils: Commit successful: ecommerce_oltp.db
+2026-04-08 21:00:45,142 [INFO] db_utils: Commit successful: ecommerce_oltp.db
+2026-04-08 21:01:16,551 [INFO] db_utils: SQL file executed: create_indexes.sql
+2026-04-08 21:01:16,551 [INFO] db_utils: Commit successful: ecommerce_oltp.db
+2026-04-08 21:01:16,574 [INFO] db_utils: Commit successful: ecommerce_oltp.db
+2026-04-08 21:02:35,104 [INFO] db_utils: Commit successful: ecommerce_oltp.db
+2026-04-08 21:03:12,748 [INFO] db_utils: Creating OLAP Star Schema...
+2026-04-08 21:03:12,773 [INFO] db_utils: SQL file executed: create_schema_star.sql
+2026-04-08 21:03:12,773 [INFO] db_utils: Commit successful: ecommerce_olap.db
+2026-04-08 21:03:12,774 [INFO] db_utils: OLAP schema ready: C:\Users\W10\Desktop\Customer Segmentation from E-Commerce Transaction Data Using RFM Analysis and Clustering\data\database\ecommerce_olap.db
+2026-04-08 21:03:12,776 [INFO] db_utils: Commit successful: ecommerce_olap.db
+2026-04-08 21:03:12,825 [INFO] db_utils:   DimDate: 1000/1095 rows loaded.
+2026-04-08 21:03:12,826 [INFO] db_utils:   DimDate: 1095/1095 rows loaded.
+2026-04-08 21:03:12,828 [INFO] db_utils: DimDate: Loading complete. Total: 1095 rows.
+2026-04-08 21:03:12,828 [INFO] db_utils: Commit successful: ecommerce_olap.db
+2026-04-08 21:03:12,902 [INFO] db_utils: Commit successful: ecommerce_oltp.db
+2026-04-08 21:03:12,924 [INFO] db_utils:   DimCustomer: 5000/5881 rows loaded.
+2026-04-08 21:03:12,927 [INFO] db_utils:   DimCustomer: 5881/5881 rows loaded.
+2026-04-08 21:03:12,930 [INFO] db_utils: DimCustomer: Loading complete. Total: 5881 rows.
+2026-04-08 21:03:12,931 [INFO] db_utils: Commit successful: ecommerce_olap.db
+2026-04-08 21:03:12,941 [INFO] db_utils:   DimProduct: 4646/4646 rows loaded.
+2026-04-08 21:03:12,944 [INFO] db_utils: DimProduct: Loading complete. Total: 4646 rows.
+2026-04-08 21:03:12,944 [INFO] db_utils: Commit successful: ecommerce_olap.db
+2026-04-08 21:03:15,244 [INFO] db_utils: Commit successful: ecommerce_oltp.db
+2026-04-08 21:03:19,003 [INFO] db_utils: Commit successful: ecommerce_olap.db
+2026-04-08 21:03:20,332 [INFO] db_utils:   FactSales: 50000/805549 rows loaded.
+2026-04-08 21:03:20,581 [INFO] db_utils:   FactSales: 100000/805549 rows loaded.
+2026-04-08 21:03:20,899 [INFO] db_utils:   FactSales: 150000/805549 rows loaded.
+2026-04-08 21:03:21,329 [INFO] db_utils:   FactSales: 200000/805549 rows loaded.
+2026-04-08 21:03:21,820 [INFO] db_utils:   FactSales: 250000/805549 rows loaded.
+2026-04-08 21:03:22,359 [INFO] db_utils:   FactSales: 300000/805549 rows loaded.
+2026-04-08 21:03:22,888 [INFO] db_utils:   FactSales: 350000/805549 rows loaded.
+2026-04-08 21:03:23,439 [INFO] db_utils:   FactSales: 400000/805549 rows loaded.
+2026-04-08 21:03:24,000 [INFO] db_utils:   FactSales: 450000/805549 rows loaded.
+2026-04-08 21:03:24,661 [INFO] db_utils:   FactSales: 500000/805549 rows loaded.
+2026-04-08 21:03:25,313 [INFO] db_utils:   FactSales: 550000/805549 rows loaded.
+2026-04-08 21:03:25,939 [INFO] db_utils:   FactSales: 600000/805549 rows loaded.
+2026-04-08 21:03:26,588 [INFO] db_utils:   FactSales: 650000/805549 rows loaded.
+2026-04-08 21:03:27,216 [INFO] db_utils:   FactSales: 700000/805549 rows loaded.
+2026-04-08 21:03:27,848 [INFO] db_utils:   FactSales: 750000/805549 rows loaded.
+2026-04-08 21:03:28,536 [INFO] db_utils:   FactSales: 800000/805549 rows loaded.
+2026-04-08 21:03:28,612 [INFO] db_utils:   FactSales: 805549/805549 rows loaded.
+2026-04-08 21:03:28,702 [INFO] db_utils: FactSales: Loading complete. Total: 805549 rows.
+2026-04-08 21:03:28,703 [INFO] db_utils: Commit successful: ecommerce_olap.db
+2026-04-08 21:03:28,989 [INFO] db_utils: Commit successful: ecommerce_oltp.db
+2026-04-08 21:03:29,194 [INFO] db_utils: Commit successful: ecommerce_olap.db
+2026-04-08 21:03:29,206 [INFO] db_utils: Verifying table row counts...
+2026-04-08 21:03:29,207 [INFO] db_utils:   DimDate: 1,095 rows
+2026-04-08 21:03:29,207 [INFO] db_utils:   DimCustomer: 5,881 rows
+2026-04-08 21:03:29,208 [INFO] db_utils:   DimProduct: 4,646 rows
+2026-04-08 21:03:29,218 [INFO] db_utils:   FactSales: 805,549 rows
+2026-04-08 21:03:29,219 [INFO] db_utils: Commit successful: ecommerce_olap.db
+2026-04-08 21:03:29,459 [INFO] db_utils: Commit successful: ecommerce_olap.db
+2026-04-08 21:03:29,480 [INFO] matplotlib.category: Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-04-08 21:03:29,482 [INFO] matplotlib.category: Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-04-08 21:03:29,496 [INFO] matplotlib.category: Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-04-08 21:03:30,509 [INFO] db_utils: Commit successful: ecommerce_olap.db
+2026-04-08 21:03:31,058 [INFO] db_utils: Commit successful: ecommerce_olap.db
+2026-04-08 21:03:54,704 [INFO] db_utils: Commit successful: ecommerce_oltp.db
+2026-04-08 21:03:55,343 [INFO] matplotlib.category: Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-04-08 21:03:55,345 [INFO] matplotlib.category: Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-04-08 21:03:55,349 [INFO] matplotlib.category: Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-04-08 21:03:55,350 [INFO] matplotlib.category: Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-04-08 21:03:55,359 [INFO] matplotlib.category: Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-04-08 21:03:55,361 [INFO] matplotlib.category: Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-04-08 21:03:55,964 [INFO] db_utils: SQL file executed: rfm_view.sql
+2026-04-08 21:03:55,965 [INFO] db_utils: Commit successful: ecommerce_oltp.db
+2026-04-08 21:03:56,590 [INFO] db_utils: Commit successful: ecommerce_oltp.db
+2026-04-08 21:03:57,303 [INFO] db_utils: Commit successful: ecommerce_oltp.db
+2026-04-08 21:03:59,943 [INFO] db_utils: Commit successful: ecommerce_oltp.db
+2026-04-08 21:04:29,274 [INFO] db_utils: Commit successful: ecommerce_oltp.db
+2026-04-08 21:04:29,287 [INFO] db_utils: Commit successful: ecommerce_oltp.db
+2026-04-08 21:05:35,208 [INFO] db_utils: Commit successful: ecommerce_oltp.db
+2026-04-08 21:05:36,387 [INFO] db_utils: Commit successful: ecommerce_oltp.db
+2026-04-08 21:06:05,446 [INFO] db_utils: Commit successful: ecommerce_olap.db
+2026-04-08 21:06:05,460 [INFO] matplotlib.category: Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-04-08 21:06:05,462 [INFO] matplotlib.category: Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-04-08 21:06:05,474 [INFO] matplotlib.category: Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-04-08 21:06:05,477 [INFO] matplotlib.category: Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-04-08 21:07:18,131 [INFO] db_utils: Commit successful: ecommerce_olap.db
+2026-04-08 21:07:18,144 [INFO] matplotlib.category: Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-04-08 21:07:18,146 [INFO] matplotlib.category: Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-04-08 21:07:18,158 [INFO] matplotlib.category: Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-04-08 21:07:18,160 [INFO] matplotlib.category: Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.

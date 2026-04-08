@@ -1,7 +1,4 @@
-"""
-Kumeleme (Clustering) yardimci fonksiyonlari.
-K-Means ve Hierarchical Clustering, metrik hesaplama ve segment isimlendirme.
-"""
+"""Clustering utility functions for K-Means, Hierarchical Clustering, and segment naming."""
 
 import numpy as np
 import pandas as pd
@@ -14,14 +11,14 @@ warnings.filterwarnings('ignore', category=FutureWarning)
 
 
 def winsorize(series: pd.Series, lower: float = 0.01, upper: float = 0.99) -> pd.Series:
-    """Serinin alt ve ust persentillerini kirparak outlier etkisini azaltir."""
+    """Clip outliers at given percentiles."""
     lo = series.quantile(lower)
     hi = series.quantile(upper)
     return series.clip(lo, hi)
 
 
 def log1p_transform(df: pd.DataFrame, cols: list) -> pd.DataFrame:
-    """Secili sutunlara log1p donusumu uygular."""
+    """Apply log1p transformation to selected columns."""
     df = df.copy()
     for col in cols:
         df[col] = np.log1p(df[col])
@@ -29,14 +26,7 @@ def log1p_transform(df: pd.DataFrame, cols: list) -> pd.DataFrame:
 
 
 def scale_features(df: pd.DataFrame, feature_cols: list):
-    """
-    StandardScaler ile ozellikleri olcekler.
-
-    Returns
-    -------
-    df_scaled : pd.DataFrame  — olceklenmis DataFrame
-    scaler    : StandardScaler — geri donusum icin
-    """
+    """Scale features using StandardScaler. Returns (scaled_df, scaler)."""
     scaler = StandardScaler()
     X_scaled = scaler.fit_transform(df[feature_cols])
     df_scaled = pd.DataFrame(X_scaled, columns=feature_cols, index=df.index)
@@ -44,10 +34,7 @@ def scale_features(df: pd.DataFrame, feature_cols: list):
 
 
 def compute_elbow_metrics(X: np.ndarray, k_range, random_state: int = 42) -> pd.DataFrame:
-    """
-    Verilen k araliginda K-Means calistirip Elbow (inertia),
-    Silhouette, Davies-Bouldin ve Calinski-Harabasz skorlarini hesaplar.
-    """
+    """Run K-Means for each k and compute Inertia, Silhouette, Davies-Bouldin, Calinski-Harabasz."""
     results = []
     for k in k_range:
         km = KMeans(n_clusters=k, random_state=random_state, n_init=10)
@@ -63,20 +50,20 @@ def compute_elbow_metrics(X: np.ndarray, k_range, random_state: int = 42) -> pd.
 
 
 def fit_kmeans(X: np.ndarray, k: int, random_state: int = 42) -> tuple:
-    """K-Means uygular. (model, labels) dondurur."""
+    """Fit K-Means and return (model, labels)."""
     km = KMeans(n_clusters=k, random_state=random_state, n_init=10)
     labels = km.fit_predict(X)
     return km, labels
 
 
 def fit_hierarchical(X: np.ndarray, k: int, linkage: str = 'ward') -> np.ndarray:
-    """Hierarchical (Agglomerative) Clustering uygular. labels dondurur."""
+    """Fit Agglomerative Clustering and return labels."""
     hc = AgglomerativeClustering(n_clusters=k, linkage=linkage)
     return hc.fit_predict(X)
 
 
 def evaluate_clustering(X: np.ndarray, labels: np.ndarray, method: str = '') -> dict:
-    """Verilen etiketler icin uç kumeleme metrigini hesaplar."""
+    """Compute three clustering evaluation metrics."""
     return {
         'method':       method,
         'silhouette':   round(silhouette_score(X, labels), 4),
@@ -88,15 +75,8 @@ def evaluate_clustering(X: np.ndarray, labels: np.ndarray, method: str = '') -> 
 def name_segments(rfm_with_labels: pd.DataFrame,
                   rfm_cols: list = None) -> pd.DataFrame:
     """
-    Kume merkezleri (recency, frequency, monetary) bazinda
-    her kume icin anlamli bir segment ismi atar.
-
-    Recency dusuk + Frequency/Monetary yuksek  → Champions
-    Recency dusuk + Frequency yuksek            → Loyal Customers
-    Recency orta  + Frequency/Monetary orta     → Potential Loyalist
-    Recency yuksek + Frequency yuksek           → At Risk
-    Recency yuksek + Frequency dusuk            → Hibernating
-    Recency cok yuksek                          → Lost
+    Assign meaningful segment names based on cluster RFM centroids.
+    Low recency + high frequency/monetary = Champions, etc.
     """
     if rfm_cols is None:
         rfm_cols = ['recency', 'frequency', 'monetary']
@@ -106,11 +86,8 @@ def name_segments(rfm_with_labels: pd.DataFrame,
 
     cluster_stats = df.groupby(cluster_col)[rfm_cols].mean()
 
-    # Recency: dusuk = iyi, Frequency+Monetary: yuksek = iyi
-    # Normalize 0-1 arasi
+    # Normalize to 0-1; recency is inverted (lower = better)
     norm = (cluster_stats - cluster_stats.min()) / (cluster_stats.max() - cluster_stats.min() + 1e-9)
-
-    # RFM skor (recency ters)
     norm['rfm_score'] = (1 - norm['recency']) * 0.4 + norm['frequency'] * 0.3 + norm['monetary'] * 0.3
     norm = norm.sort_values('rfm_score', ascending=False)
 

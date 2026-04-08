@@ -1,8 +1,4 @@
-"""
-Veri dogrulama modulu.
-Assertion-bazli kontroller ile temizlenmis verinin
-beklenen kalite standartlarini karsiladigini dogrular.
-"""
+"""Data validation module with chainable quality checks and profiling."""
 
 import logging
 import pandas as pd
@@ -11,119 +7,106 @@ logger = logging.getLogger("data_validation")
 
 
 class DataValidator:
-    """
-    DataFrame uzerinde zincirleme (chained) kalite kontrolleri calistirir.
-    Her kontrol sonucu results listesine eklenir.
-    Rapor icin .report() metodunu cagir.
-    """
+    """Runs chainable quality checks on a DataFrame. Call .report() for results."""
 
     def __init__(self, df: pd.DataFrame, stage: str = ""):
         self.df = df
         self.stage = stage
         self.results = []
 
-    # ─────────────────────────────────────────
-    # Kontrol Metodlari
-    # ─────────────────────────────────────────
-
     def check_no_nulls(self, column: str):
-        """Sutunda NULL deger olmadigini kontrol eder."""
+        """Check that a column has no NULL values."""
         null_count = self.df[column].isnull().sum()
         self._add(
-            rule=f"'{column}' NULL kontrolu",
+            rule=f"'{column}' no nulls",
             passed=null_count == 0,
-            detail=f"{null_count} NULL deger bulundu",
+            detail=f"{null_count} NULL values found",
         )
         return self
 
     def check_positive_values(self, column: str):
-        """Sutundaki tum degerlerin > 0 olduğunu kontrol eder."""
+        """Check that all values in a column are > 0."""
         neg_count = (self.df[column] <= 0).sum()
         self._add(
-            rule=f"'{column}' pozitif deger kontrolu",
+            rule=f"'{column}' positive values",
             passed=neg_count == 0,
-            detail=f"{neg_count} sifir/negatif deger bulundu",
+            detail=f"{neg_count} zero/negative values found",
         )
         return self
 
     def check_no_negatives(self, column: str):
-        """Sutunda negatif deger olmadigini kontrol eder (0 kabul edilir)."""
+        """Check that a column has no negative values (zero is allowed)."""
         neg_count = (self.df[column] < 0).sum()
         self._add(
-            rule=f"'{column}' negatif deger kontrolu",
+            rule=f"'{column}' no negatives",
             passed=neg_count == 0,
-            detail=f"{neg_count} negatif deger bulundu",
+            detail=f"{neg_count} negative values found",
         )
         return self
 
     def check_no_duplicates(self, subset: list = None):
-        """Duplike satirlarin olmadigini kontrol eder."""
+        """Check for duplicate rows."""
         dup_count = self.df.duplicated(subset=subset).sum()
-        col_info = f"({', '.join(subset)})" if subset else "(tum sutunlar)"
+        col_info = f"({', '.join(subset)})" if subset else "(all columns)"
         self._add(
-            rule=f"Duplike kontrol {col_info}",
+            rule=f"No duplicates {col_info}",
             passed=dup_count == 0,
-            detail=f"{dup_count} duplike satir bulundu",
+            detail=f"{dup_count} duplicate rows found",
         )
         return self
 
     def check_date_range(self, column: str, min_date: str, max_date: str):
-        """Tarih sutununun belirtilen aralikta olduğunu kontrol eder."""
+        """Check that a date column falls within [min_date, max_date]."""
         col = pd.to_datetime(self.df[column], errors="coerce")
         out_of_range = ((col < min_date) | (col > max_date)).sum()
         self._add(
-            rule=f"'{column}' tarih araligi [{min_date}, {max_date}]",
+            rule=f"'{column}' date range [{min_date}, {max_date}]",
             passed=out_of_range == 0,
-            detail=f"{out_of_range} aralik-disi kayit bulundu",
+            detail=f"{out_of_range} out-of-range records found",
         )
         return self
 
     def check_unique(self, column: str):
-        """Sutundaki degerlerin benzersiz olduğunu kontrol eder."""
+        """Check that all values in a column are unique."""
         dup_count = self.df[column].duplicated().sum()
         self._add(
-            rule=f"'{column}' benzersizlik kontrolu",
+            rule=f"'{column}' uniqueness",
             passed=dup_count == 0,
-            detail=f"{dup_count} tekrarlayan deger bulundu",
+            detail=f"{dup_count} duplicate values found",
         )
         return self
 
     def check_min_rows(self, min_count: int):
-        """DataFrame'in belirtilen minimum satir sayisina sahip olduğunu kontrol eder."""
+        """Check that the DataFrame has at least min_count rows."""
         actual = len(self.df)
         self._add(
-            rule=f"Minimum satir sayisi (>= {min_count})",
+            rule=f"Minimum row count (>= {min_count})",
             passed=actual >= min_count,
-            detail=f"Mevcut satir sayisi: {actual}",
+            detail=f"Actual row count: {actual}",
         )
         return self
 
     def check_no_cancelled(self, column: str = "Invoice"):
-        """Iptal faturalarin (C prefix) bulunmadigini kontrol eder."""
+        """Check that no cancelled invoices (C prefix) are present."""
         cancelled = self.df[column].astype(str).str.startswith("C").sum()
         self._add(
-            rule=f"'{column}' iptal fatura kontrolu",
+            rule=f"'{column}' no cancelled invoices",
             passed=cancelled == 0,
-            detail=f"{cancelled} iptal fatura bulundu",
+            detail=f"{cancelled} cancelled invoices found",
         )
         return self
 
     def check_value_in_set(self, column: str, allowed: set):
-        """Sutundaki degerlerin izin verilen kumede olduğunu kontrol eder."""
+        """Check that all values in a column belong to the allowed set."""
         invalid = (~self.df[column].isin(allowed)).sum()
         self._add(
-            rule=f"'{column}' gecerli deger kumesi kontrolu",
+            rule=f"'{column}' valid value set",
             passed=invalid == 0,
-            detail=f"{invalid} gecersiz deger bulundu",
+            detail=f"{invalid} invalid values found",
         )
         return self
 
-    # ─────────────────────────────────────────
-    # Raporlama
-    # ─────────────────────────────────────────
-
     def _add(self, rule: str, passed: bool, detail: str):
-        """Kontrol sonucunu ic listeye ekler ve loglar."""
         status = "PASS" if passed else "FAIL"
         logger.info(f"  [{status}] {rule}: {detail}")
         self.results.append(
@@ -131,66 +114,56 @@ class DataValidator:
         )
 
     def report(self) -> pd.DataFrame:
-        """Tum kontrol sonuclarini DataFrame olarak dondurur."""
+        """Return all check results as a DataFrame."""
         df = pd.DataFrame(self.results)
         passed = (df["status"] == "PASS").sum()
         total = len(df)
         failed = total - passed
 
         print(f"\n{'='*55}")
-        print(f"  Veri Kalite Raporu: {self.stage}")
+        print(f"  Data Quality Report: {self.stage}")
         print(f"{'='*55}")
         print(f"  PASS: {passed}/{total}   FAIL: {failed}/{total}")
         print(f"{'='*55}\n")
 
         if failed > 0:
             failed_rules = df[df["status"] == "FAIL"]["rule"].tolist()
-            logger.warning(f"Basarisiz kontroller: {failed_rules}")
+            logger.warning(f"Failed checks: {failed_rules}")
 
         return df
 
     def assert_all_pass(self):
-        """
-        Herhangi bir kontrol basarisiz olursa ValueError firlatir.
-        Pipeline'da hard stop icin kullanilir.
-        """
+        """Raise ValueError if any check failed. Use as a pipeline hard stop."""
         df = pd.DataFrame(self.results)
         failed = df[df["status"] == "FAIL"]
         if not failed.empty:
             raise ValueError(
-                f"Veri dogrulama basarisiz! "
-                f"Basarisiz kurallar: {failed['rule'].tolist()}"
+                f"Data validation failed! "
+                f"Failed rules: {failed['rule'].tolist()}"
             )
-        logger.info("Tum dogrulama kontrolleri basarili.")
+        logger.info("All validation checks passed.")
 
 
 def data_quality_profile(df: pd.DataFrame, stage: str = "") -> pd.DataFrame:
-    """
-    DataFrame icin sutun bazli kalite profili olusturur.
-    Temizleme oncesi ve sonrasi karsilastirma icin kullanilir.
-
-    Returns:
-        Her sutun icin null orani, benzersiz deger, min/max/ortalama iceren DataFrame.
-    """
+    """Generate a column-level quality profile for a DataFrame."""
     profile = pd.DataFrame({
-        "sutun":          df.columns,
-        "dtype":          [str(t) for t in df.dtypes],
-        "toplam_satir":   len(df),
-        "null_sayisi":    df.isnull().sum().values,
-        "null_pct":       (df.isnull().sum() / len(df) * 100).round(2).values,
-        "benzersiz":      df.nunique().values,
-        "doluluk_pct":    ((1 - df.isnull().mean()) * 100).round(2).values,
+        "column":       df.columns,
+        "dtype":        [str(t) for t in df.dtypes],
+        "total_rows":   len(df),
+        "null_count":   df.isnull().sum().values,
+        "null_pct":     (df.isnull().sum() / len(df) * 100).round(2).values,
+        "unique":       df.nunique().values,
+        "completeness": ((1 - df.isnull().mean()) * 100).round(2).values,
     })
 
-    # Numerik sutunlar icin ek istatistikler
     num_cols = df.select_dtypes(include="number").columns
-    profile["min"] = profile["sutun"].map(
+    profile["min"] = profile["column"].map(
         lambda c: df[c].min() if c in num_cols else "-"
     )
-    profile["max"] = profile["sutun"].map(
+    profile["max"] = profile["column"].map(
         lambda c: df[c].max() if c in num_cols else "-"
     )
-    profile["ortalama"] = profile["sutun"].map(
+    profile["mean"] = profile["column"].map(
         lambda c: round(df[c].mean(), 2) if c in num_cols else "-"
     )
 

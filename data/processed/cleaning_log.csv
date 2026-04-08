@@ -1,6 +1,6 @@
-adim,gerekce,onceki_satir,sonraki_satir,cikarilan_satir,cikarilan_pct
-Iptal Fatura Temizleme,Invoice No C ile baslayan satirlar iptal edilmis siparisleri temsil eder; gelir analizi icin cikarilir,1067371,1047877,19494,1.83
-NULL CustomerID Temizleme,"CustomerID bos olan 242,257 satir misafir/anonim kullanicilara aittir. RFM analizi musteri bazli yapilacagindan bu satirlar cikartilir",1047877,805620,242257,23.12
-Negatif/Sifir Miktar Temizleme,Quantity <= 0 olan satirlar iade veya veri hatasini temsil eder; satis analizi icin cikarilir,805620,805620,0,0.0
-Gecersiz Fiyat Temizleme,Price <= 0 olan satirlar test kayitlari veya hata icermektedir; gelir hesabi icin cikarilir,805620,805549,71,0.01
-Duplike Satir Temizleme,Ayni fatura+urun+miktar+fiyat+musteri kombinasyonunun tekrarlanmasi veri girisi hatasi olarak degerlendirilir,805549,779421,26128,3.24
+step,reason,rows_before,rows_after,rows_removed,removed_pct
+Cancelled Invoice Removal,Rows with Invoice No starting with C represent cancelled orders; removed for revenue analysis,1067371,1047877,19494,1.83
+NULL CustomerID Removal,"242,257 rows with empty CustomerID belong to guest/anonymous users. Removed because RFM analysis is customer-based",1047877,805620,242257,23.12
+Negative/Zero Quantity Removal,Rows with Quantity <= 0 represent returns or data errors; removed for sales analysis,805620,805620,0,0.0
+Invalid Price Removal,Rows with Price <= 0 contain test records or errors; removed for revenue computation,805620,805549,71,0.01
+Duplicate Row Removal,Repeated invoice+product+qty+price+customer combinations are treated as data entry errors,805549,779421,26128,3.24
