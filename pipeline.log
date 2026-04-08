@@ -345,3 +345,36 @@
 2026-03-16 13:19:48,586 [INFO] matplotlib.category: Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
 2026-03-16 13:19:48,602 [INFO] matplotlib.category: Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
 2026-03-16 13:19:48,605 [INFO] matplotlib.category: Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-04-08 17:34:00,122 [INFO] db_utils: Commit basarili: ecommerce_oltp.db
+2026-04-08 17:34:00,858 [INFO] matplotlib.category: Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-04-08 17:34:00,861 [INFO] matplotlib.category: Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-04-08 17:34:00,864 [INFO] matplotlib.category: Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-04-08 17:34:00,866 [INFO] matplotlib.category: Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-04-08 17:34:00,874 [INFO] matplotlib.category: Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-04-08 17:34:00,875 [INFO] matplotlib.category: Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-04-08 17:34:01,501 [INFO] db_utils: SQL dosyasi calistirildi: rfm_view.sql
+2026-04-08 17:34:01,501 [INFO] db_utils: Commit basarili: ecommerce_oltp.db
+2026-04-08 17:34:02,136 [INFO] db_utils: Commit basarili: ecommerce_oltp.db
+2026-04-08 17:34:02,900 [INFO] db_utils: Commit basarili: ecommerce_oltp.db
+2026-04-08 17:34:05,538 [INFO] db_utils: Commit basarili: ecommerce_oltp.db
+2026-04-08 17:35:07,430 [INFO] db_utils: Commit basarili: ecommerce_oltp.db
+2026-04-08 17:35:08,029 [INFO] matplotlib.category: Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-04-08 17:35:08,029 [INFO] matplotlib.category: Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-04-08 17:35:08,029 [INFO] matplotlib.category: Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-04-08 17:35:08,045 [INFO] matplotlib.category: Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-04-08 17:35:08,045 [INFO] matplotlib.category: Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-04-08 17:35:08,045 [INFO] matplotlib.category: Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-04-08 17:35:08,626 [INFO] db_utils: SQL dosyasi calistirildi: rfm_view.sql
+2026-04-08 17:35:08,626 [INFO] db_utils: Commit basarili: ecommerce_oltp.db
+2026-04-08 17:35:09,221 [INFO] db_utils: Commit basarili: ecommerce_oltp.db
+2026-04-08 17:35:09,922 [INFO] db_utils: Commit basarili: ecommerce_oltp.db
+2026-04-08 17:35:12,701 [INFO] db_utils: Commit basarili: ecommerce_oltp.db
+2026-04-08 17:35:42,581 [INFO] db_utils: Commit basarili: ecommerce_oltp.db
+2026-04-08 17:35:42,599 [INFO] db_utils: Commit basarili: ecommerce_oltp.db
+2026-04-08 17:38:27,279 [INFO] db_utils: Commit basarili: ecommerce_oltp.db
+2026-04-08 17:38:28,511 [INFO] db_utils: Commit basarili: ecommerce_oltp.db
+2026-04-08 17:39:02,109 [INFO] db_utils: Commit basarili: ecommerce_olap.db
+2026-04-08 17:39:02,126 [INFO] matplotlib.category: Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-04-08 17:39:02,126 [INFO] matplotlib.category: Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-04-08 17:39:02,126 [INFO] matplotlib.category: Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-04-08 17:39:02,143 [INFO] matplotlib.category: Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
